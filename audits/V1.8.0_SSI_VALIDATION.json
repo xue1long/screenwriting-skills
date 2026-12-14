@@ -1,0 +1,33 @@
+{
+  "release": "AI 编剧知识库与开发系统 v1.8.0",
+  "skill": "story-structure-design v2.0.0",
+  "engine": "Story Structure Intelligence v1.0.0",
+  "coverage": [
+    "喜剧",
+    "悬疑",
+    "恐怖",
+    "复仇爽剧",
+    "生存冒险",
+    "爱情情感"
+  ],
+  "modes_integrated": [
+    "DESIGN",
+    "DIAGNOSE",
+    "REVISE",
+    "COMPRESS"
+  ],
+  "fixtures": [
+    "收到 60 秒职场喜剧",
+    "末日封闭空间生存混合类型",
+    "反转型悬疑短片"
+  ],
+  "tests": {
+    "ssi_static_and_fixture_regression": "PASS",
+    "package_regression": "PASS 67/67",
+    "live_model_skill_invocation": "NOT RUN"
+  },
+  "limitations": [
+    "当前测试验证文件结构、路由、策略卡和固定样本的预期映射，不代表真实模型调用时分类准确率已被统计验证。",
+    "六类策略是第一批可用覆盖，不是完整类型本体。"
+  ]
+}

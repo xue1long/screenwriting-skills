@@ -1,0 +1,356 @@
+{
+  "package": "AI 编剧知识库与开发系统 v1.7.2",
+  "sample": "《收到》60秒职场喜剧",
+  "test_type": "offline executable package/static/artifact regression; no live LLM runtime invocation",
+  "passed": 65,
+  "total": 67,
+  "failed": [
+    {
+      "check": "root_version_1.7.2",
+      "pass": false,
+      "detail": "1.8.0"
+    },
+    {
+      "check": "root_readme_version_1.7.2",
+      "pass": false,
+      "detail": ""
+    }
+  ],
+  "checks": [
+    {
+      "check": "root_version_1.7.2",
+      "pass": false,
+      "detail": "1.8.0"
+    },
+    {
+      "check": "orchestrator_version_1.2.0",
+      "pass": true,
+      "detail": "1.2.0"
+    },
+    {
+      "check": "root_readme_version_1.7.2",
+      "pass": false,
+      "detail": ""
+    },
+    {
+      "check": "orchestrator_readme_version_1.2.0",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "stale_claim_absent:当前已安装的专业子 Skill 是多电影案例库和",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "stale_claim_absent:结构、人物、对白和全稿审查暂由总控内置工作流执行",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "stale_claim_absent:当前真实集成的专业能力是多电影案例库和场景生成与",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "route_exists:orchestrator",
+      "pass": true,
+      "detail": "skills/screenplay-development-orchestrator/SKILL.md"
+    },
+    {
+      "check": "root_route_declared:orchestrator",
+      "pass": true,
+      "detail": "skills/screenplay-development-orchestrator/SKILL.md"
+    },
+    {
+      "check": "route_exists:story_structure",
+      "pass": true,
+      "detail": "skills/story-structure-design/SKILL.md"
+    },
+    {
+      "check": "root_route_declared:story_structure",
+      "pass": true,
+      "detail": "skills/story-structure-design/SKILL.md"
+    },
+    {
+      "check": "route_exists:character_relationship",
+      "pass": true,
+      "detail": "skills/character-relationship-design/SKILL.md"
+    },
+    {
+      "check": "root_route_declared:character_relationship",
+      "pass": true,
+      "detail": "skills/character-relationship-design/SKILL.md"
+    },
+    {
+      "check": "route_exists:dialogue_expression",
+      "pass": true,
+      "detail": "skills/dialogue-screenplay-expression/SKILL.md"
+    },
+    {
+      "check": "root_route_declared:dialogue_expression",
+      "pass": true,
+      "detail": "skills/dialogue-screenplay-expression/SKILL.md"
+    },
+    {
+      "check": "route_exists:scene_generation",
+      "pass": true,
+      "detail": "skills/scene-generation-diagnosis/SKILL.md"
+    },
+    {
+      "check": "root_route_declared:scene_generation",
+      "pass": true,
+      "detail": "skills/scene-generation-diagnosis/SKILL.md"
+    },
+    {
+      "check": "root_has_unique_routing_contract",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "orchestrator_has_unique_deep_routes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "orchestrator_registry_has_all_specialists",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "module_index_mentions_v1.2.0",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "module_index_no_old_installed_claim",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "orchestrator_workflow_exists:workflows/develop_story_core.md",
+      "pass": true,
+      "detail": "/mnt/data/work_v1_8/busanxing-screenwriting-skill/skills/screenplay-development-orchestrator/workflows/develop_story_core.md"
+    },
+    {
+      "check": "orchestrator_workflow_exists:workflows/develop_structure.md",
+      "pass": true,
+      "detail": "/mnt/data/work_v1_8/busanxing-screenwriting-skill/skills/screenplay-development-orchestrator/workflows/develop_structure.md"
+    },
+    {
+      "check": "orchestrator_workflow_exists:workflows/develop_characters.md",
+      "pass": true,
+      "detail": "/mnt/data/work_v1_8/busanxing-screenwriting-skill/skills/screenplay-development-orchestrator/workflows/develop_characters.md"
+    },
+    {
+      "check": "orchestrator_workflow_exists:workflows/dialogue_and_format.md",
+      "pass": true,
+      "detail": "/mnt/data/work_v1_8/busanxing-screenwriting-skill/skills/screenplay-development-orchestrator/workflows/dialogue_and_format.md"
+    },
+    {
+      "check": "orchestrator_workflow_exists:workflows/full_script_review.md",
+      "pass": true,
+      "detail": "/mnt/data/work_v1_8/busanxing-screenwriting-skill/skills/screenplay-development-orchestrator/workflows/full_script_review.md"
+    },
+    {
+      "check": "orchestrator_workflow_exists:workflows/revision_management.md",
+      "pass": true,
+      "detail": "/mnt/data/work_v1_8/busanxing-screenwriting-skill/skills/screenplay-development-orchestrator/workflows/revision_management.md"
+    },
+    {
+      "check": "orchestrator_workflow_exists:workflows/project_pipeline.md",
+      "pass": true,
+      "detail": "/mnt/data/work_v1_8/busanxing-screenwriting-skill/skills/screenplay-development-orchestrator/workflows/project_pipeline.md"
+    },
+    {
+      "check": "orchestrator_workflow_exists:workflows/develop_story_core.md",
+      "pass": true,
+      "detail": "/mnt/data/work_v1_8/busanxing-screenwriting-skill/skills/screenplay-development-orchestrator/workflows/develop_story_core.md"
+    },
+    {
+      "check": "orchestrator_workflow_exists:workflows/full_script_review.md",
+      "pass": true,
+      "detail": "/mnt/data/work_v1_8/busanxing-screenwriting-skill/skills/screenplay-development-orchestrator/workflows/full_script_review.md"
+    },
+    {
+      "check": "orchestrator_workflow_exists:workflows/integration_and_conflict_resolution.md",
+      "pass": true,
+      "detail": "/mnt/data/work_v1_8/busanxing-screenwriting-skill/skills/screenplay-development-orchestrator/workflows/integration_and_conflict_resolution.md"
+    },
+    {
+      "check": "orchestrator_workflow_exists:workflows/project_pipeline.md",
+      "pass": true,
+      "detail": "/mnt/data/work_v1_8/busanxing-screenwriting-skill/skills/screenplay-development-orchestrator/workflows/project_pipeline.md"
+    },
+    {
+      "check": "orchestrator_workflow_exists:workflows/project_intake_and_routing.md",
+      "pass": true,
+      "detail": "/mnt/data/work_v1_8/busanxing-screenwriting-skill/skills/screenplay-development-orchestrator/workflows/project_intake_and_routing.md"
+    },
+    {
+      "check": "orchestrator_workflow_exists:workflows/integration_and_conflict_resolution.md",
+      "pass": true,
+      "detail": "/mnt/data/work_v1_8/busanxing-screenwriting-skill/skills/screenplay-development-orchestrator/workflows/integration_and_conflict_resolution.md"
+    },
+    {
+      "check": "orchestrator_workflow_exists:workflows/full_script_review.md",
+      "pass": true,
+      "detail": "/mnt/data/work_v1_8/busanxing-screenwriting-skill/skills/screenplay-development-orchestrator/workflows/full_script_review.md"
+    },
+    {
+      "check": "orchestrator_workflow_exists:workflows/revision_management.md",
+      "pass": true,
+      "detail": "/mnt/data/work_v1_8/busanxing-screenwriting-skill/skills/screenplay-development-orchestrator/workflows/revision_management.md"
+    },
+    {
+      "check": "workflow_count:story_structure",
+      "pass": true,
+      "detail": "4/4"
+    },
+    {
+      "check": "workflow_bodies_not_identical:story_structure",
+      "pass": true,
+      "detail": "unique=4"
+    },
+    {
+      "check": "workflow_count:character_relationship",
+      "pass": true,
+      "detail": "4/4"
+    },
+    {
+      "check": "workflow_bodies_not_identical:character_relationship",
+      "pass": true,
+      "detail": "unique=4"
+    },
+    {
+      "check": "workflow_count:dialogue_expression",
+      "pass": true,
+      "detail": "5/5"
+    },
+    {
+      "check": "workflow_bodies_not_identical:dialogue_expression",
+      "pass": true,
+      "detail": "unique=5"
+    },
+    {
+      "check": "workflow_count:scene_generation",
+      "pass": true,
+      "detail": "4/4"
+    },
+    {
+      "check": "workflow_bodies_not_identical:scene_generation",
+      "pass": true,
+      "detail": "unique=4"
+    },
+    {
+      "check": "sample_brief_invariant:60 秒",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "sample_brief_invariant:小雨",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "sample_brief_invariant:阿凯",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "sample_brief_invariant:经理仅通过工作群消息出现",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "sample_brief_invariant:7 个节拍",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "sample_brief_invariant:主动说明边界",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "sample_brief_invariant:这回是你自己收到的",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "golden_script_invariant:17:59",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "golden_script_invariant:自动回复：收到",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "golden_script_invariant:谁留下补数据？",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "golden_script_invariant:关闭自动回复",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "golden_script_invariant:明早九点给你",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "golden_script_invariant:请确认先保证数据准确",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "golden_script_invariant:工作群｜经理：** 收到",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "golden_script_invariant:这回是你自己收到的",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "cross_skill_handoff_preserved:结构 Beat Sheet",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "cross_skill_handoff_preserved:人物 Bible/弧光",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "cross_skill_handoff_preserved:场景蓝图",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "cross_skill_handoff_preserved:对白策略",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "cross_skill_handoff_preserved:总控",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "cross_skill_handoff_preserved:场景诊断与回归修订记录",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "cross_skill_handoff_preserved:接口验收",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}

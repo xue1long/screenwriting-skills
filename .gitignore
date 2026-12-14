@@ -1,0 +1,67 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Temporary, cache, logs, and build output
+.tmp/
+.cache/
+logs/
+*.log
+dist/
+build/
+
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+*secret*
+*token*
+*credential*
+*cookie*
+*sealed_key*
+*adjudication_key*
+
+# Staging, recovery, and internal blind-test material
+.staging/
+**/.staging/
+01_AI编剧Skill_完整整理包_2026-12-14.zip
+02_B7-01D_恐怖机制研究与验证/
+03_B7-01D-21_冻结提交原件/
+B7-01D-19_Independent_Coding_Kit_and_Adjudication_Gate_v0.1.0/
+B7-01D_历史联网研究资料恢复包_2026-12-14.zip
+04_AGENT执行提示词_B7-01D-22.md
+README_先读.md
+SHA256SUMS.txt
+**/internal_restricted/
+**/03_sealed_internal/
+**/02_internal_reference/
+**/coder_A_submission.json
+**/coder_B_submission.json
+**/frozen_original_coder_*.json
+**/frozen_submissions/
+
+# Historical recovery bundles and ZIP archives are retained locally, but are
+# not part of the curated source release. Re-evaluate individual assets before
+# any future exception.
+*.zip
+*.zip.sha256
+
+# Local publication/audit workpapers (keep out of the public source tree)
+asset_inventory.csv
+asset_classification.md
+excluded_assets.md
+git_initial_state.txt
+repository_audit.md
+remote_repository_check.md
+validation_report.md
+reference_integrity_report.md
+github_release_manifest.md
+git_publish_report.md

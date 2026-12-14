@@ -1,0 +1,69 @@
+{
+  "standard": "FDS-001@1.0.0",
+  "audit_version": "1.4.0",
+  "date": "2026-12-13",
+  "audit_scope": "L3-selective key dramatic scene units; desk-audited, not full edit-scene census or timecoded viewing review",
+  "films": [
+    {
+      "case_id": "FILM-2016-SEOUL-STATION",
+      "title": "《首尔站》",
+      "scene_file": "scene_audits/01_seoul_station_scene_audit.md",
+      "scene_units": 12,
+      "delivery_score": 82,
+      "status": "review",
+      "timecodes_verified": false,
+      "level": "L3-selective"
+    },
+    {
+      "case_id": "FILM-2020-ALIVE",
+      "title": "《#活着》",
+      "scene_file": "scene_audits/02_alive_scene_audit.md",
+      "scene_units": 13,
+      "delivery_score": 84,
+      "status": "review",
+      "timecodes_verified": false,
+      "level": "L3-selective"
+    },
+    {
+      "case_id": "FILM-2007-REC",
+      "title": "《死亡录像》",
+      "scene_file": "scene_audits/03_rec_scene_audit.md",
+      "scene_units": 11,
+      "delivery_score": 83,
+      "status": "review",
+      "timecodes_verified": false,
+      "level": "L3-selective"
+    },
+    {
+      "case_id": "FILM-2004-DAWN-OF-THE-DEAD",
+      "title": "《活死人黎明》（2004）",
+      "scene_file": "scene_audits/04_dawn_of_the_dead_scene_audit.md",
+      "scene_units": 12,
+      "delivery_score": 82,
+      "status": "review",
+      "timecodes_verified": false,
+      "level": "L3-selective"
+    },
+    {
+      "case_id": "FILM-2013-WORLD-WAR-Z",
+      "title": "《僵尸世界大战》",
+      "scene_file": "scene_audits/05_world_war_z_scene_audit.md",
+      "scene_units": 11,
+      "delivery_score": 82,
+      "status": "review",
+      "timecodes_verified": false,
+      "level": "L3-selective"
+    },
+    {
+      "case_id": "FILM-2016-TRAIN-TO-BUSAN",
+      "title": "《釜山行》",
+      "scene_file": "scene_audits/06_train_to_busan_scene_audit.md",
+      "scene_units": 15,
+      "delivery_score": 86,
+      "status": "review",
+      "timecodes_verified": false,
+      "level": "L3-selective"
+    }
+  ],
+  "approval_rule": "No case may be approved until a specified release copy is reviewed, timecodes are recorded, scene facts are checked, L4 claims are supported, and a second reviewer samples >=20% of scenes."
+}

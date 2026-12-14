@@ -1,0 +1,31 @@
+{
+  "id": "shoudao_60s",
+  "title": "收到",
+  "medium": "60秒短视频",
+  "subject_matter": [
+    "职场"
+  ],
+  "primary_genre": "comedy",
+  "secondary_genres": [
+    "workplace_satire"
+  ],
+  "mechanisms": [
+    "自动回复造成的信息/责任错位",
+    "重复升级",
+    "人物回避策略反噬",
+    "首尾回扣"
+  ],
+  "protagonist_goal": "准时下班",
+  "central_conflict": "不敢拒绝领导导致自动回复替自己承诺加班",
+  "engine": "领导连续追加要求，自动回复将回避策略逐步放大为承诺",
+  "expected_primary_strategy": "comedy",
+  "expected_supporting_strategy": "short_form_pacing",
+  "must_preserve": [
+    "7个节拍",
+    "60秒时长目标",
+    "小雨由回避到主动表达边界",
+    "自动回复导致加班承诺",
+    "小雨关闭自动回复并提出明早九点交付",
+    "结尾回扣收到"
+  ]
+}

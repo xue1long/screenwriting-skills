@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "suites": [
+    {
+      "command": "run_v1_8_0_regression.py",
+      "returncode": 0
+    },
+    {
+      "command": "ssi_regression.py",
+      "returncode": 0
+    }
+  ]
+}

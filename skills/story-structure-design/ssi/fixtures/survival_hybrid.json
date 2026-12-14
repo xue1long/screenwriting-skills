@@ -1,0 +1,26 @@
+{
+  "id": "survival_hybrid",
+  "title": "末日封闭空间生存故事（结构测试样本）",
+  "medium": "长片",
+  "subject_matter": [
+    "末日",
+    "封闭交通空间"
+  ],
+  "primary_genre": "survival_adventure",
+  "secondary_genres": [
+    "horror",
+    "drama"
+  ],
+  "mechanisms": [
+    "阶段任务链",
+    "资源/空间限制",
+    "未知威胁",
+    "团队道德选择"
+  ],
+  "expected_primary_strategy": "survival_adventure",
+  "expected_supporting_strategy": [
+    "horror",
+    "romance_emotional"
+  ],
+  "note": "辅助类型应按实际关系线证据加载；没有爱情关系证据时不得强行启用 romance。此样本用于验证生存主类型优先和辅助类型边界。"
+}

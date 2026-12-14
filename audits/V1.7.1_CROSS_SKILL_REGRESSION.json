@@ -1,0 +1,136 @@
+{
+  "package": "AI编剧Skill集成包 v1.7.1",
+  "sample": "《收到》60秒职场喜剧",
+  "test_type": "人工按各 Skill 实际工作流逐项执行 + 独立文件/元数据静态核验；非部署环境模型工具调用测试",
+  "path_checks": [
+    {
+      "check": "routed_workflow",
+      "path": "skills/screenplay-development-orchestrator/SKILL.md",
+      "exists": true
+    },
+    {
+      "check": "routed_workflow",
+      "path": "skills/screenplay-development-orchestrator/workflows/project_intake_and_routing.md",
+      "exists": true
+    },
+    {
+      "check": "routed_workflow",
+      "path": "skills/story-structure-design/SKILL.md",
+      "exists": true
+    },
+    {
+      "check": "routed_workflow",
+      "path": "skills/story-structure-design/workflows/structure_design.md",
+      "exists": true
+    },
+    {
+      "check": "routed_workflow",
+      "path": "skills/story-structure-design/workflows/structure_compression.md",
+      "exists": true
+    },
+    {
+      "check": "routed_workflow",
+      "path": "skills/character-relationship-design/SKILL.md",
+      "exists": true
+    },
+    {
+      "check": "routed_workflow",
+      "path": "skills/character-relationship-design/workflows/character_design.md",
+      "exists": true
+    },
+    {
+      "check": "routed_workflow",
+      "path": "skills/character-relationship-design/workflows/character_arc.md",
+      "exists": true
+    },
+    {
+      "check": "routed_workflow",
+      "path": "skills/scene-generation-diagnosis/SKILL.md",
+      "exists": true
+    },
+    {
+      "check": "routed_workflow",
+      "path": "skills/scene-generation-diagnosis/workflows/generate_scene.md",
+      "exists": true
+    },
+    {
+      "check": "routed_workflow",
+      "path": "skills/scene-generation-diagnosis/workflows/diagnose_scene.md",
+      "exists": true
+    },
+    {
+      "check": "routed_workflow",
+      "path": "skills/scene-generation-diagnosis/workflows/rewrite_scene.md",
+      "exists": true
+    },
+    {
+      "check": "routed_workflow",
+      "path": "skills/dialogue-screenplay-expression/SKILL.md",
+      "exists": true
+    },
+    {
+      "check": "routed_workflow",
+      "path": "skills/dialogue-screenplay-expression/workflows/dialogue_plan.md",
+      "exists": true
+    },
+    {
+      "check": "routed_workflow",
+      "path": "skills/dialogue-screenplay-expression/workflows/dialogue_write.md",
+      "exists": true
+    },
+    {
+      "check": "routed_workflow",
+      "path": "skills/dialogue-screenplay-expression/workflows/dialogue_diagnosis.md",
+      "exists": true
+    },
+    {
+      "check": "routed_workflow",
+      "path": "skills/dialogue-screenplay-expression/workflows/screenplay_format.md",
+      "exists": true
+    },
+    {
+      "check": "root_frontmatter_version",
+      "observed": "1.7.0",
+      "expected": "1.7.1",
+      "pass": false
+    },
+    {
+      "check": "root_skill_recognizes_three_specialists",
+      "pass": true
+    },
+    {
+      "check": "root_skill_legacy_claim_removed",
+      "pass": false
+    },
+    {
+      "check": "orchestrator_frontmatter_version",
+      "observed": "1.0.0",
+      "expected": "1.2.0",
+      "pass": false
+    }
+  ],
+  "path_check_pass": 17,
+  "path_check_total": 17,
+  "metadata_semantic_checks": [
+    {
+      "check": "root_frontmatter_version",
+      "observed": "1.7.0",
+      "expected": "1.7.1",
+      "pass": false
+    },
+    {
+      "check": "root_skill_recognizes_three_specialists",
+      "pass": true
+    },
+    {
+      "check": "root_skill_legacy_claim_removed",
+      "pass": false
+    },
+    {
+      "check": "orchestrator_frontmatter_version",
+      "observed": "1.0.0",
+      "expected": "1.2.0",
+      "pass": false
+    }
+  ]
+}

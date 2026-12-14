@@ -1,0 +1,25 @@
+{
+  "id": "mystery_twist",
+  "title": "反转型悬疑故事（结构测试样本）",
+  "medium": "短片",
+  "subject_matter": [
+    "都市"
+  ],
+  "primary_genre": "mystery",
+  "secondary_genres": [
+    "thriller"
+  ],
+  "mechanisms": [
+    "核心疑问",
+    "线索链",
+    "受限视点",
+    "重新解释前文"
+  ],
+  "expected_primary_strategy": "mystery",
+  "expected_supporting_strategy": "thriller_tension",
+  "must_preserve": [
+    "公平线索",
+    "误导有证据基础",
+    "真相回溯解释前文"
+  ]
+}

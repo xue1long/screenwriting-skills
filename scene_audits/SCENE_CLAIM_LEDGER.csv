@@ -1,0 +1,223 @@
+﻿claim_id,scene_audit_file,scene_id,layer,claim_summary,source_basis,confidence,status,review_note
+CLM-SEOUL-S01-F01,01_seoul_station_scene_audit.md,S01,F,一名状态异常、颈部带伤的无家者在车站周边倒下；旁人试图求助。,KOFIC 官方简介 + Plot Explained 事件顺序；中。时间码：未核验。,中/待核,review,事实摘要由公开剧情材料与现有案例资料整理，需指定版看片确认。
+CLM-SEOUL-S01-I01,01_seoul_station_scene_audit.md,S01,I,以低关注度人物开启高危事件；让灾难先发生在被社会忽视的人身上。,KOFIC 官方简介 + Plot Explained 事件顺序；中。时间码：未核验。,中/分析推断,review,戏剧功能属于分析解释，不是外部来源直接证明。
+CLM-SEOUL-S01-P01,01_seoul_station_scene_audit.md,S01,P,不要只用贫困者当气氛道具；要给其行动、关系和被忽视的后果。,KOFIC 官方简介 + Plot Explained 事件顺序；中。时间码：未核验。,中/迁移假设,review,迁移原则需通过原创场景测试验证。
+CLM-SEOUL-S02-F01,01_seoul_station_scene_audit.md,S02,F,报案者带警员寻找倒下的无家者，追查过程中出现复活/攻击。,Plot Explained timeline；KOFIC 对首尔站疫情扩散的官方简介；中。时间码：未核验。,中/待核,review,事实摘要由公开剧情材料与现有案例资料整理，需指定版看片确认。
+CLM-SEOUL-S02-I01,01_seoul_station_scene_audit.md,S02,I,先让权威流程失灵，再让危险用行动证明自身。,Plot Explained timeline；KOFIC 对首尔站疫情扩散的官方简介；中。时间码：未核验。,中/分析推断,review,戏剧功能属于分析解释，不是外部来源直接证明。
+CLM-SEOUL-S02-P01,01_seoul_station_scene_audit.md,S02,P,信息揭示要通过现场后果，而非角色提前解释规则。,Plot Explained timeline；KOFIC 对首尔站疫情扩散的官方简介；中。时间码：未核验。,中/迁移假设,review,迁移原则需通过原创场景测试验证。
+CLM-SEOUL-S03-F01,01_seoul_station_scene_audit.md,S03,F,海善拒绝继续回到原有被剥削处境，基雄因经济压力试图让她回到旧安排。,KOFIC 官方简介；Plot Explained；Maps of Movies 的场景定位说明；中。时间码：未核验。,中/待核,review,事实摘要由公开剧情材料与现有案例资料整理，需指定版看片确认。
+CLM-SEOUL-S03-I01,01_seoul_station_scene_audit.md,S03,I,把人物的旧困境变成灾难中的行动限制。,KOFIC 官方简介；Plot Explained；Maps of Movies 的场景定位说明；中。时间码：未核验。,中/分析推断,review,戏剧功能属于分析解释，不是外部来源直接证明。
+CLM-SEOUL-S03-P01,01_seoul_station_scene_audit.md,S03,P,避免把剥削关系误写成平等情侣冲突；用具体利益和控制动作表达不对等。,KOFIC 官方简介；Plot Explained；Maps of Movies 的场景定位说明；中。时间码：未核验。,中/迁移假设,review,迁移原则需通过原创场景测试验证。
+CLM-SEOUL-S04-F01,01_seoul_station_scene_audit.md,S04,F,感染者在车站和街道袭击人群，公共交通枢纽迅速失序。,KOFIC 官方简介；Plot Explained timeline；中。时间码：未核验。,中/待核,review,事实摘要由公开剧情材料与现有案例资料整理，需指定版看片确认。
+CLM-SEOUL-S04-I01,01_seoul_station_scene_audit.md,S04,I,城市灾难通过多个具体空间逐步占领，而非一句“全城沦陷”。,KOFIC 官方简介；Plot Explained timeline；中。时间码：未核验。,中/分析推断,review,戏剧功能属于分析解释，不是外部来源直接证明。
+CLM-SEOUL-S04-P01,01_seoul_station_scene_audit.md,S04,P,群体场面必须有可辨识的局部目标与空间方向，避免只堆混乱镜头。,KOFIC 官方简介；Plot Explained timeline；中。时间码：未核验。,中/迁移假设,review,迁移原则需通过原创场景测试验证。
+CLM-SEOUL-S05-F01,01_seoul_station_scene_audit.md,S05,F,海善等幸存者进入警察设施寻求庇护，受伤警员转化，空间内发生感染。,Plot Explained timeline；一般剧情梗概辅助；中。时间码：未核验。,中/待核,review,事实摘要由公开剧情材料与现有案例资料整理，需指定版看片确认。
+CLM-SEOUL-S05-I01,01_seoul_station_scene_audit.md,S05,I,“避难点失效”应来自此前建立的隐患，而非纯随机。,Plot Explained timeline；一般剧情梗概辅助；中。时间码：未核验。,中/分析推断,review,戏剧功能属于分析解释，不是外部来源直接证明。
+CLM-SEOUL-S05-P01,01_seoul_station_scene_audit.md,S05,P,清楚展示空间出口、门禁和人员分布，否则观众无法理解逃生选择。,Plot Explained timeline；一般剧情梗概辅助；中。时间码：未核验。,中/迁移假设,review,迁移原则需通过原创场景测试验证。
+CLM-SEOUL-S06-F01,01_seoul_station_scene_audit.md,S06,F,海善与老人进入救护车，车内对危险的理解不一致，车辆失控后两人转入地下通道。,Plot Explained timeline；Maps of Movies 对救护车和隧道段的定位；中。时间码：未核验。,中/待核,review,事实摘要由公开剧情材料与现有案例资料整理，需指定版看片确认。
+CLM-SEOUL-S06-I01,01_seoul_station_scene_audit.md,S06,I,让逃生工具具有双重性：它既可能是资源，也可能成为危险源。,Plot Explained timeline；Maps of Movies 对救护车和隧道段的定位；中。时间码：未核验。,中/分析推断,review,戏剧功能属于分析解释，不是外部来源直接证明。
+CLM-SEOUL-S06-P01,01_seoul_station_scene_audit.md,S06,P,若同一段只增加奔跑，没有目标变化，就会成为重复追逐。,Plot Explained timeline；Maps of Movies 对救护车和隧道段的定位；中。时间码：未核验。,中/迁移假设,review,迁移原则需通过原创场景测试验证。
+CLM-SEOUL-S07-F01,01_seoul_station_scene_audit.md,S07,F,锡圭与基雄前往医院，希望寻找海善或医疗安全，却发现医院已被感染者占据。,Plot Explained timeline；KOFIC 简介；中。时间码：未核验。,中/待核,review,事实摘要由公开剧情材料与现有案例资料整理，需指定版看片确认。
+CLM-SEOUL-S07-I01,01_seoul_station_scene_audit.md,S07,I,重复主题可以，但每次重复必须带来人物或信息的增量。,Plot Explained timeline；KOFIC 简介；中。时间码：未核验。,中/分析推断,review,戏剧功能属于分析解释，不是外部来源直接证明。
+CLM-SEOUL-S07-P01,01_seoul_station_scene_audit.md,S07,P,不能只把医院拍成丧尸布景；需要说明它为什么改变角色计划。,Plot Explained timeline；KOFIC 简介；中。时间码：未核验。,中/迁移假设,review,迁移原则需通过原创场景测试验证。
+CLM-SEOUL-S08-F01,01_seoul_station_scene_audit.md,S08,F,基雄通过电话联系海善；附近的感染威胁与防暴警察封锁线同时存在。,Plot Explained timeline；Maps of Movies 的会贤站/封锁线场景定位；中。时间码：未核验。,中/待核,review,事实摘要由公开剧情材料与现有案例资料整理，需指定版看片确认。
+CLM-SEOUL-S08-I01,01_seoul_station_scene_audit.md,S08,I,通讯每次恢复都应改变关系/风险，而非只用于传递剧情。,Plot Explained timeline；Maps of Movies 的会贤站/封锁线场景定位；中。时间码：未核验。,中/分析推断,review,戏剧功能属于分析解释，不是外部来源直接证明。
+CLM-SEOUL-S08-P01,01_seoul_station_scene_audit.md,S08,P,制度批判要区分防疫目标、错误识别与执行暴力，避免把所有机构扁平化。,Plot Explained timeline；Maps of Movies 的会贤站/封锁线场景定位；中。时间码：未核验。,中/迁移假设,review,迁移原则需通过原创场景测试验证。
+CLM-SEOUL-S09-F01,01_seoul_station_scene_audit.md,S09,F,老人试图越过封锁向当局说明感染情况，遭到军方射击；感染者冲破边界。,Plot Explained timeline；公开剧情梗概辅助；中。时间码：未核验。,中/待核,review,事实摘要由公开剧情材料与现有案例资料整理，需指定版看片确认。
+CLM-SEOUL-S09-I01,01_seoul_station_scene_audit.md,S09,I,让制度冲突通过明确的决策错误和执行后果呈现。,Plot Explained timeline；公开剧情梗概辅助；中。时间码：未核验。,中/分析推断,review,戏剧功能属于分析解释，不是外部来源直接证明。
+CLM-SEOUL-S09-P01,01_seoul_station_scene_audit.md,S09,P,避免把老人之死抽象为符号；须保留他具体想传递的信息。,Plot Explained timeline；公开剧情梗概辅助；中。时间码：未核验。,中/迁移假设,review,迁移原则需通过原创场景测试验证。
+CLM-SEOUL-S10-F01,01_seoul_station_scene_audit.md,S10,F,海善进入空置样板公寓，联系基雄并与他会合。,Plot Explained timeline；Maps of Movies 对样板公寓的场景说明；中。时间码：未核验。,中/待核,review,事实摘要由公开剧情材料与现有案例资料整理，需指定版看片确认。
+CLM-SEOUL-S10-I01,01_seoul_station_scene_audit.md,S10,I,给角色一个短暂喘息场，利用安静让关系信息进入。,Plot Explained timeline；Maps of Movies 对样板公寓的场景说明；中。时间码：未核验。,中/分析推断,review,戏剧功能属于分析解释，不是外部来源直接证明。
+CLM-SEOUL-S10-P01,01_seoul_station_scene_audit.md,S10,P,不要把“终于会合”误写成危机已经解除。,Plot Explained timeline；Maps of Movies 对样板公寓的场景说明；中。时间码：未核验。,中/迁移假设,review,迁移原则需通过原创场景测试验证。
+CLM-SEOUL-S11-F01,01_seoul_station_scene_audit.md,S11,F,锡圭与海善会合，身份揭示使其“父亲/保护者”外观转为剥削者；基雄试图阻止他。,Plot Explained；KOFIC；Maps of Movies；需成片逐句复核；中偏低。时间码：未核验。,中/待核,review,事实摘要由公开剧情材料与现有案例资料整理，需指定版看片确认。
+CLM-SEOUL-S11-I01,01_seoul_station_scene_audit.md,S11,I,让反转改写此前行为的意义，而不是凭空增加新设定。,Plot Explained；KOFIC；Maps of Movies；需成片逐句复核；中偏低。时间码：未核验。,中/分析推断,review,戏剧功能属于分析解释，不是外部来源直接证明。
+CLM-SEOUL-S11-P01,01_seoul_station_scene_audit.md,S11,P,必须在成片复核锡圭身份揭露的全部对白/行为，不从二手梗概补全细节。,Plot Explained；KOFIC；Maps of Movies；需成片逐句复核；中偏低。时间码：未核验。,中/迁移假设,review,迁移原则需通过原创场景测试验证。
+CLM-SEOUL-S12-F01,01_seoul_station_scene_audit.md,S12,F,锡圭对海善施暴；海善死亡后显露感染并复活，反过来袭击锡圭。,Plot Explained；KOFIC；结局细节需对指定发行版复核；中偏低。时间码：未核验。,中/待核,review,事实摘要由公开剧情材料与现有案例资料整理，需指定版看片确认。
+CLM-SEOUL-S12-I01,01_seoul_station_scene_audit.md,S12,I,让结局同时完成情节后果与主题反讽。,Plot Explained；KOFIC；结局细节需对指定发行版复核；中偏低。时间码：未核验。,中/分析推断,review,戏剧功能属于分析解释，不是外部来源直接证明。
+CLM-SEOUL-S12-P01,01_seoul_station_scene_audit.md,S12,P,不要把感染复仇浪漫化；海善的主体性不能只靠死后变成怪物来证明。,Plot Explained；KOFIC；结局细节需对指定发行版复核；中偏低。时间码：未核验。,中/迁移假设,review,迁移原则需通过原创场景测试验证。
+CLM-ALIVE-S01-F01,02_alive_scene_audit.md,S01,F,俊宇在家中面对窗外城市突然发生感染和暴力；最初仍试图理解屏幕之外的变化。,公开剧情梗概；影片基础资料；中。时间码：未核验。,中/待核,review,事实摘要由公开剧情材料与现有案例资料整理，需指定版看片确认。
+CLM-ALIVE-S01-I01,02_alive_scene_audit.md,S01,I,先打破日常规则，再让主人公在狭小空间中重新制定规则。,公开剧情梗概；影片基础资料；中。时间码：未核验。,中/分析推断,review,戏剧功能属于分析解释，不是外部来源直接证明。
+CLM-ALIVE-S01-P01,02_alive_scene_audit.md,S01,P,不要让“疫情突然爆发”代替主角具体反应；必须呈现第一次错误判断。,公开剧情梗概；影片基础资料；中。时间码：未核验。,中/迁移假设,review,迁移原则需通过原创场景测试验证。
+CLM-ALIVE-S02-F01,02_alive_scene_audit.md,S02,F,俊宇用家具堵住入口，检查门外并接收家人消息。,公开剧情梗概；中。时间码：未核验。,中/待核,review,事实摘要由公开剧情材料与现有案例资料整理，需指定版看片确认。
+CLM-ALIVE-S02-I01,02_alive_scene_audit.md,S02,I,让防御方案有明确收益，也提前露出它无法解决的问题。,公开剧情梗概；中。时间码：未核验。,中/分析推断,review,戏剧功能属于分析解释，不是外部来源直接证明。
+CLM-ALIVE-S02-P01,02_alive_scene_audit.md,S02,P,路障不应成为万能安全机制；后续必须有破坏它的因果。,公开剧情梗概；中。时间码：未核验。,中/迁移假设,review,迁移原则需通过原创场景测试验证。
+CLM-ALIVE-S03-F01,02_alive_scene_audit.md,S03,F,俊宇发布求救信息，并使用无人机查看街区和周边楼宇。,公开剧情梗概；Netflix 国际页面概述孤立与数字失联；中。时间码：未核验。,中/待核,review,事实摘要由公开剧情材料与现有案例资料整理，需指定版看片确认。
+CLM-ALIVE-S03-I01,02_alive_scene_audit.md,S03,I,用主角可操作的设备代替无成本全知镜头。,公开剧情梗概；Netflix 国际页面概述孤立与数字失联；中。时间码：未核验。,中/分析推断,review,戏剧功能属于分析解释，不是外部来源直接证明。
+CLM-ALIVE-S03-P01,02_alive_scene_audit.md,S03,P,无人机必须有电量、距离、操控和风险边界，避免变成万能侦察器。,公开剧情梗概；Netflix 国际页面概述孤立与数字失联；中。时间码：未核验。,中/迁移假设,review,迁移原则需通过原创场景测试验证。
+CLM-ALIVE-S04-F01,02_alive_scene_audit.md,S04,F,网络、供水等基础服务变得不可靠，食物逐渐减少。,公开剧情梗概；案例事实卡；中。时间码：未核验。,中/待核,review,事实摘要由公开剧情材料与现有案例资料整理，需指定版看片确认。
+CLM-ALIVE-S04-I01,02_alive_scene_audit.md,S04,I,资源变化最好由明确事件触发，并改变下一个行动目标。,公开剧情梗概；案例事实卡；中。时间码：未核验。,中/分析推断,review,戏剧功能属于分析解释，不是外部来源直接证明。
+CLM-ALIVE-S04-P01,02_alive_scene_audit.md,S04,P,资源台账用“充足/受限/耗尽/未知”记录，不编出片中未给出的数量。,公开剧情梗概；案例事实卡；中。时间码：未核验。,中/迁移假设,review,迁移原则需通过原创场景测试验证。
+CLM-ALIVE-S05-F01,02_alive_scene_audit.md,S05,F,俊宇的动静吸引感染者，公寓防线被突破，食物被毁；他利用阳台/高度差摆脱威胁。,公开剧情梗概；中。时间码：未核验。,中/待核,review,事实摘要由公开剧情材料与现有案例资料整理，需指定版看片确认。
+CLM-ALIVE-S05-I01,02_alive_scene_audit.md,S05,I,主角制造噪音/做错决定后，必须承担连锁后果。,公开剧情梗概；中。时间码：未核验。,中/分析推断,review,戏剧功能属于分析解释，不是外部来源直接证明。
+CLM-ALIVE-S05-P01,02_alive_scene_audit.md,S05,P,动作戏须有清晰空间图：入口、窗、阳台和可用退路。,公开剧情梗概；中。时间码：未核验。,中/迁移假设,review,迁移原则需通过原创场景测试验证。
+CLM-ALIVE-S06-F01,02_alive_scene_audit.md,S06,F,短暂通信让俊宇听到家人留下的混乱信息；情绪失控后他冲出公寓又被迫退回。,公开剧情梗概；二手剧情资料；中。时间码：未核验。,中/待核,review,事实摘要由公开剧情材料与现有案例资料整理，需指定版看片确认。
+CLM-ALIVE-S06-I01,02_alive_scene_audit.md,S06,I,角色心理状态必须导致行为选择，不能只靠独白表达。,公开剧情梗概；二手剧情资料；中。时间码：未核验。,中/分析推断,review,戏剧功能属于分析解释，不是外部来源直接证明。
+CLM-ALIVE-S06-P01,02_alive_scene_audit.md,S06,P,要区分“看见家人最后留言”和“确认家人死亡”；信息不充分才有悬念。,公开剧情梗概；二手剧情资料；中。时间码：未核验。,中/迁移假设,review,迁移原则需通过原创场景测试验证。
+CLM-ALIVE-S07-F01,02_alive_scene_audit.md,S07,F,俊宇在绝望时注意到对面楼宇的光信号，确认还有另一名幸存者宥彬。,公开剧情梗概；Netflix 国际页面对孤立主题的介绍；中。时间码：未核验。,中/待核,review,事实摘要由公开剧情材料与现有案例资料整理，需指定版看片确认。
+CLM-ALIVE-S07-I01,02_alive_scene_audit.md,S07,I,一个微小信息可以重启人物目标，但不能立刻解决空间障碍。,公开剧情梗概；Netflix 国际页面对孤立主题的介绍；中。时间码：未核验。,中/分析推断,review,戏剧功能属于分析解释，不是外部来源直接证明。
+CLM-ALIVE-S07-P01,02_alive_scene_audit.md,S07,P,信号要有明确编码或回馈，否则观众无法确认双方真的沟通。,公开剧情梗概；Netflix 国际页面对孤立主题的介绍；中。时间码：未核验。,中/迁移假设,review,迁移原则需通过原创场景测试验证。
+CLM-ALIVE-S08-F01,02_alive_scene_audit.md,S08,F,宥彬尝试抛出绳索建立连接，初次失败；随后借助无人机完成连接，但感染者沿绳索爬行，俊宇牺牲设备分散注意。,公开剧情梗概；中。时间码：未核验。,中/待核,review,事实摘要由公开剧情材料与现有案例资料整理，需指定版看片确认。
+CLM-ALIVE-S08-I01,02_alive_scene_audit.md,S08,I,让技术解决一个问题的同时制造另一个问题。,公开剧情梗概；中。时间码：未核验。,中/分析推断,review,戏剧功能属于分析解释，不是外部来源直接证明。
+CLM-ALIVE-S08-P01,02_alive_scene_audit.md,S08,P,不要让工具出现只为方便剧情；需提前展示其功能和脆弱性。,公开剧情梗概；中。时间码：未核验。,中/迁移假设,review,迁移原则需通过原创场景测试验证。
+CLM-ALIVE-S09-F01,02_alive_scene_audit.md,S09,F,俊宇进入邻居单元寻找食物、衣物和通讯工具，再把对讲设备送给宥彬。,公开剧情梗概；中。时间码：未核验。,中/待核,review,事实摘要由公开剧情材料与现有案例资料整理，需指定版看片确认。
+CLM-ALIVE-S09-I01,02_alive_scene_audit.md,S09,I,每次搜刮应给人物带来新能力、新债务或新危险。,公开剧情梗概；中。时间码：未核验。,中/分析推断,review,戏剧功能属于分析解释，不是外部来源直接证明。
+CLM-ALIVE-S09-P01,02_alive_scene_audit.md,S09,P,物资种类要对应后续具体行动，避免无意义道具清单。,公开剧情梗概；中。时间码：未核验。,中/迁移假设,review,迁移原则需通过原创场景测试验证。
+CLM-ALIVE-S10-F01,02_alive_scene_audit.md,S10,F,宥彬意外发出噪音，感染者聚集到她的门口；俊宇通过制造另一处声音转移注意力。,公开剧情梗概；中。时间码：未核验。,中/待核,review,事实摘要由公开剧情材料与现有案例资料整理，需指定版看片确认。
+CLM-ALIVE-S10-I01,02_alive_scene_audit.md,S10,I,合作戏要分配明确任务、同步条件和失败后果。,公开剧情梗概；中。时间码：未核验。,中/分析推断,review,戏剧功能属于分析解释，不是外部来源直接证明。
+CLM-ALIVE-S10-P01,02_alive_scene_audit.md,S10,P,若一方没有主动方案，双主角就会退化成救援者/被救者。,公开剧情梗概；中。时间码：未核验。,中/迁移假设,review,迁移原则需通过原创场景测试验证。
+CLM-ALIVE-S11-F01,02_alive_scene_audit.md,S11,F,两人决定穿越楼层寻找相对安全区域，遇到提供食物和水的陌生人。,公开剧情梗概；中。时间码：未核验。,中/待核,review,事实摘要由公开剧情材料与现有案例资料整理，需指定版看片确认。
+CLM-ALIVE-S11-I01,02_alive_scene_audit.md,S11,I,安全地点应同时带来资源收益和新权力关系。,公开剧情梗概；中。时间码：未核验。,中/分析推断,review,戏剧功能属于分析解释，不是外部来源直接证明。
+CLM-ALIVE-S11-P01,02_alive_scene_audit.md,S11,P,反转需先埋下不协调的行为或环境线索，不能只凭“陌生人坏”。,公开剧情梗概；中。时间码：未核验。,中/迁移假设,review,迁移原则需通过原创场景测试验证。
+CLM-ALIVE-S12-F01,02_alive_scene_audit.md,S12,F,陌生人把宥彬关进有感染妻子的房间；宥彬设法控制感染者并反击，局面反噬陌生人。,公开剧情梗概；中。时间码：未核验。,中/待核,review,事实摘要由公开剧情材料与现有案例资料整理，需指定版看片确认。
+CLM-ALIVE-S12-I01,02_alive_scene_audit.md,S12,I,让人物能力先被建立，再在危机中产生回报。,公开剧情梗概；中。时间码：未核验。,中/分析推断,review,戏剧功能属于分析解释，不是外部来源直接证明。
+CLM-ALIVE-S12-P01,02_alive_scene_audit.md,S12,P,枪声作为解决方案必须承担声音暴露的代价。,公开剧情梗概；中。时间码：未核验。,中/迁移假设,review,迁移原则需通过原创场景测试验证。
+CLM-ALIVE-S13-F01,02_alive_scene_audit.md,S13,F,两人赶往屋顶，在感染者追逐中等待救援；外部广播解释救援方利用网络求救信息定位幸存者，标签完成语义变化。,公开剧情梗概；Netflix 页面主题介绍；中。时间码：未核验。,中/待核,review,事实摘要由公开剧情材料与现有案例资料整理，需指定版看片确认。
+CLM-ALIVE-S13-I01,02_alive_scene_audit.md,S13,I,结尾回收开头物件/符号时，要让其经历意义变化。,公开剧情梗概；Netflix 页面主题介绍；中。时间码：未核验。,中/分析推断,review,戏剧功能属于分析解释，不是外部来源直接证明。
+CLM-ALIVE-S13-P01,02_alive_scene_audit.md,S13,P,救援机制需要前文埋设线索，避免结尾突然出现方便的解法。,公开剧情梗概；Netflix 页面主题介绍；中。时间码：未核验。,中/迁移假设,review,迁移原则需通过原创场景测试验证。
+CLM-REC-S01-F01,03_rec_scene_audit.md,S01,F,记者安赫拉与摄影师巴勃罗跟拍消防站夜班，日常流程和轻松互动建立节目形式。,ICAA 官方简介；IMDb plot synopsis；FoundFootageCritic；中。时间码：未核验。,中/待核,review,事实摘要由公开剧情材料与现有案例资料整理，需指定版看片确认。
+CLM-REC-S01-I01,03_rec_scene_audit.md,S01,I,先建立记录者职责，再用突发事件改变其拍摄伦理。,ICAA 官方简介；IMDb plot synopsis；FoundFootageCritic；中。时间码：未核验。,中/分析推断,review,戏剧功能属于分析解释，不是外部来源直接证明。
+CLM-REC-S01-P01,03_rec_scene_audit.md,S01,P,摄影机为何持续开机、谁有权决定停拍，必须在人物关系中体现。,ICAA 官方简介；IMDb plot synopsis；FoundFootageCritic；中。时间码：未核验。,中/迁移假设,review,迁移原则需通过原创场景测试验证。
+CLM-REC-S02-F01,03_rec_scene_audit.md,S02,F,消防员接到公寓老人求助，安赫拉和巴勃罗随队出发。,ICAA 官方扩展简介；IMDb plot synopsis；中。时间码：未核验。,中/待核,review,事实摘要由公开剧情材料与现有案例资料整理，需指定版看片确认。
+CLM-REC-S02-I01,03_rec_scene_audit.md,S02,I,用角色职业义务把危险带到身边。,ICAA 官方扩展简介；IMDb plot synopsis；中。时间码：未核验。,中/分析推断,review,戏剧功能属于分析解释，不是外部来源直接证明。
+CLM-REC-S02-P01,03_rec_scene_audit.md,S02,P,动机必须足以解释人物为何冒险，不能只靠好奇心。,ICAA 官方扩展简介；IMDb plot synopsis；中。时间码：未核验。,中/迁移假设,review,迁移原则需通过原创场景测试验证。
+CLM-REC-S03-F01,03_rec_scene_audit.md,S03,F,救援人员进入公寓处理异常老人，老人突然攻击并咬伤警员/消防人员。,ICAA 官方简介；IMDb 剧情概要；中。时间码：未核验。,中/待核,review,事实摘要由公开剧情材料与现有案例资料整理，需指定版看片确认。
+CLM-REC-S03-I01,03_rec_scene_audit.md,S03,I,让第一个暴力事件改变整个故事的空间规则。,ICAA 官方简介；IMDb 剧情概要；中。时间码：未核验。,中/分析推断,review,戏剧功能属于分析解释，不是外部来源直接证明。
+CLM-REC-S03-P01,03_rec_scene_audit.md,S03,P,封锁由谁下令、为什么封锁，在成片中的信息顺序要逐镜确认。,ICAA 官方简介；IMDb 剧情概要；中。时间码：未核验。,中/迁移假设,review,迁移原则需通过原创场景测试验证。
+CLM-REC-S04-F01,03_rec_scene_audit.md,S04,F,消防/警员试图返回确认情况，感染者袭击并造成更多伤亡；摄影机记录下现场混乱。,IMDb plot synopsis；What’s After the Movie plot timeline；中。时间码：未核验。,中/待核,review,事实摘要由公开剧情材料与现有案例资料整理，需指定版看片确认。
+CLM-REC-S04-I01,03_rec_scene_audit.md,S04,I,空间结构要制造方向不确定和距离成本。,IMDb plot synopsis；What’s After the Movie plot timeline；中。时间码：未核验。,中/分析推断,review,戏剧功能属于分析解释，不是外部来源直接证明。
+CLM-REC-S04-P01,03_rec_scene_audit.md,S04,P,镜头晃动本身不等于悬念；观众必须理解人物想去哪里。,IMDb plot synopsis；What’s After the Movie plot timeline；中。时间码：未核验。,中/迁移假设,review,迁移原则需通过原创场景测试验证。
+CLM-REC-S05-F01,03_rec_scene_audit.md,S05,F,安赫拉采访住户，包括女孩詹妮弗及其母亲；关于生病的说法与宠物狗线索出现。,IMDb plot synopsis；FoundFootageCritic 对片头纪录片质感的分析；中。时间码：未核验。,中/待核,review,事实摘要由公开剧情材料与现有案例资料整理，需指定版看片确认。
+CLM-REC-S05-I01,03_rec_scene_audit.md,S05,I,让角色提问为观众整理信息，但回答应保留不确定性。,IMDb plot synopsis；FoundFootageCritic 对片头纪录片质感的分析；中。时间码：未核验。,中/分析推断,review,戏剧功能属于分析解释，不是外部来源直接证明。
+CLM-REC-S05-P01,03_rec_scene_audit.md,S05,P,避免把 exposition 变成角色突然讲设定；信息必须与眼前利益相关。,IMDb plot synopsis；FoundFootageCritic 对片头纪录片质感的分析；中。时间码：未核验。,中/迁移假设,review,迁移原则需通过原创场景测试验证。
+CLM-REC-S06-F01,03_rec_scene_audit.md,S06,F,穿防护装备的卫生人员检查伤者，解释疾病类似狂犬病，并提到狗在兽医处的传播线索。,IMDb plot synopsis；ICAA 简介确认封闭建筑求生框架；中。时间码：未核验。,中/待核,review,事实摘要由公开剧情材料与现有案例资料整理，需指定版看片确认。
+CLM-REC-S06-I01,03_rec_scene_audit.md,S06,I,规则揭示最好只解决一部分疑问，留下新的更危险未知。,IMDb plot synopsis；ICAA 简介确认封闭建筑求生框架；中。时间码：未核验。,中/分析推断,review,戏剧功能属于分析解释，不是外部来源直接证明。
+CLM-REC-S06-P01,03_rec_scene_audit.md,S06,P,把“专家说法”写成暂定判断，而非作者全知答案。,IMDb plot synopsis；ICAA 简介确认封闭建筑求生框架；中。时间码：未核验。,中/迁移假设,review,迁移原则需通过原创场景测试验证。
+CLM-REC-S07-F01,03_rec_scene_audit.md,S07,F,更多住户发病或攻击，幸存者发现部分被认为死亡的人不见了。,IMDb plot synopsis；What’s After the Movie plot timeline；中。时间码：未核验。,中/待核,review,事实摘要由公开剧情材料与现有案例资料整理，需指定版看片确认。
+CLM-REC-S07-I01,03_rec_scene_audit.md,S07,I,每条新规则都应改变角色的行动方式。,IMDb plot synopsis；What’s After the Movie plot timeline；中。时间码：未核验。,中/分析推断,review,戏剧功能属于分析解释，不是外部来源直接证明。
+CLM-REC-S07-P01,03_rec_scene_audit.md,S07,P,不要让信息只做背景；它必须影响下一次决策。,IMDb plot synopsis；What’s After the Movie plot timeline；中。时间码：未核验。,中/迁移假设,review,迁移原则需通过原创场景测试验证。
+CLM-REC-S08-F01,03_rec_scene_audit.md,S08,F,幸存者寻找可离开建筑的路径，发现可能经工坊/地下通道逃离，但钥匙位于危险住户区域。,IMDb plot synopsis；需在指定版本回查工坊、钥匙及出口具体顺序；中偏低。时间码：未核验。,中/待核,review,事实摘要由公开剧情材料与现有案例资料整理，需指定版看片确认。
+CLM-REC-S08-I01,03_rec_scene_audit.md,S08,I,“道具型任务”要有明确位置、持有者和风险成本。,IMDb plot synopsis；需在指定版本回查工坊、钥匙及出口具体顺序；中偏低。时间码：未核验。,中/分析推断,review,戏剧功能属于分析解释，不是外部来源直接证明。
+CLM-REC-S08-P01,03_rec_scene_audit.md,S08,P,钥匙不能像游戏道具随意出现；需有可信空间逻辑。,IMDb plot synopsis；需在指定版本回查工坊、钥匙及出口具体顺序；中偏低。时间码：未核验。,中/迁移假设,review,迁移原则需通过原创场景测试验证。
+CLM-REC-S09-F01,03_rec_scene_audit.md,S09,F,安赫拉与巴勃罗被迫向上移动，进入顶层空间并发现宗教材料、记录或录音。,IMDb plot synopsis；ICAA 官方简介只支撑封闭建筑恐怖概述；中偏低。时间码：未核验。,中/待核,review,事实摘要由公开剧情材料与现有案例资料整理，需指定版看片确认。
+CLM-REC-S09-I01,03_rec_scene_audit.md,S09,I,把世界观揭露放在角色不得不进入的空间里。,IMDb plot synopsis；ICAA 官方简介只支撑封闭建筑恐怖概述；中偏低。时间码：未核验。,中/分析推断,review,戏剧功能属于分析解释，不是外部来源直接证明。
+CLM-REC-S09-P01,03_rec_scene_audit.md,S09,P,来源解释不应盖过当前逃生危机；信息和动作要并行。,IMDb plot synopsis；ICAA 官方简介只支撑封闭建筑恐怖概述；中偏低。时间码：未核验。,中/迁移假设,review,迁移原则需通过原创场景测试验证。
+CLM-REC-S10-F01,03_rec_scene_audit.md,S10,F,摄影机打开夜视，记录者在极低可见度空间里寻找目标。,IMDb plot synopsis；FoundFootageCritic；Arrow 发行附加内容说明；中。时间码：未核验。,中/待核,review,事实摘要由公开剧情材料与现有案例资料整理，需指定版看片确认。
+CLM-REC-S10-I01,03_rec_scene_audit.md,S10,I,让设备模式变化直接改变观众的信息量。,IMDb plot synopsis；FoundFootageCritic；Arrow 发行附加内容说明；中。时间码：未核验。,中/分析推断,review,戏剧功能属于分析解释，不是外部来源直接证明。
+CLM-REC-S10-P01,03_rec_scene_audit.md,S10,P,视点限制必须公平：观众可以晚知道，但不能感觉作者故意藏镜头外信息。,IMDb plot synopsis；FoundFootageCritic；Arrow 发行附加内容说明；中。时间码：未核验。,中/迁移假设,review,迁移原则需通过原创场景测试验证。
+CLM-REC-S11-F01,03_rec_scene_audit.md,S11,F,隐藏的感染源攻击；巴勃罗受袭，摄影机掉落，安赫拉试图取回并被拖入黑暗，影像结束。,IMDb plot synopsis；What’s After the Movie；ICAA 官方资料确认封闭建筑夜间恐怖；中。时间码：未核验。,中/待核,review,事实摘要由公开剧情材料与现有案例资料整理，需指定版看片确认。
+CLM-REC-S11-I01,03_rec_scene_audit.md,S11,I,让故事媒介承担结局代价，是 found-footage 的形式性高潮。,IMDb plot synopsis；What’s After the Movie；ICAA 官方资料确认封闭建筑夜间恐怖；中。时间码：未核验。,中/分析推断,review,戏剧功能属于分析解释，不是外部来源直接证明。
+CLM-REC-S11-P01,03_rec_scene_audit.md,S11,P,不要把摄像机掉落作为机械套路；必须有物理动作和人物选择支撑。,IMDb plot synopsis；What’s After the Movie；ICAA 官方资料确认封闭建筑夜间恐怖；中。时间码：未核验。,中/迁移假设,review,迁移原则需通过原创场景测试验证。
+CLM-DAWN04-S01-F01,04_dawn_of_the_dead_scene_audit.md,S01,F,安娜结束医院工作回家，与丈夫维持普通生活；新闻/警讯在背景中出现但未充分进入注意。,Universal 官方简介；Plot Explained timeline；中。时间码：未核验。,中/待核,review,事实摘要由公开剧情材料与现有案例资料整理，需指定版看片确认。
+CLM-DAWN04-S01-I01,04_dawn_of_the_dead_scene_audit.md,S01,I,让开场人物行为体现普通人的信息处理方式。,Universal 官方简介；Plot Explained timeline；中。时间码：未核验。,中/分析推断,review,戏剧功能属于分析解释，不是外部来源直接证明。
+CLM-DAWN04-S01-P01,04_dawn_of_the_dead_scene_audit.md,S01,P,不要用事后旁白解释他们为什么没察觉；用注意力分配表现。,Universal 官方简介；Plot Explained timeline；中。时间码：未核验。,中/迁移假设,review,迁移原则需通过原创场景测试验证。
+CLM-DAWN04-S02-F01,04_dawn_of_the_dead_scene_audit.md,S02,F,邻居感染者袭击，丈夫被咬并转化；安娜从住宅逃出。,Plot Explained timeline；中。时间码：未核验。,中/待核,review,事实摘要由公开剧情材料与现有案例资料整理，需指定版看片确认。
+CLM-DAWN04-S02-I01,04_dawn_of_the_dead_scene_audit.md,S02,I,用家庭空间失效完成主角脱离原世界。,Plot Explained timeline；中。时间码：未核验。,中/分析推断,review,戏剧功能属于分析解释，不是外部来源直接证明。
+CLM-DAWN04-S02-P01,04_dawn_of_the_dead_scene_audit.md,S02,P,感染规则需稳定、明确，避免观众无法判断角色行动是否合理。,Plot Explained timeline；中。时间码：未核验。,中/迁移假设,review,迁移原则需通过原创场景测试验证。
+CLM-DAWN04-S03-F01,04_dawn_of_the_dead_scene_audit.md,S03,F,安娜逃离社区，遭遇抢车/道路混乱并发生碰撞，遇见警员肯尼斯等幸存者。,Plot Explained timeline；中。时间码：未核验。,中/待核,review,事实摘要由公开剧情材料与现有案例资料整理，需指定版看片确认。
+CLM-DAWN04-S03-I01,04_dawn_of_the_dead_scene_audit.md,S03,I,团队建立应伴随风险交换和角色分工。,Plot Explained timeline；中。时间码：未核验。,中/分析推断,review,戏剧功能属于分析解释，不是外部来源直接证明。
+CLM-DAWN04-S03-P01,04_dawn_of_the_dead_scene_audit.md,S03,P,新成员加入时要给他们独立目标，不要只有“加入主角团”。,Plot Explained timeline；中。时间码：未核验。,中/迁移假设,review,迁移原则需通过原创场景测试验证。
+CLM-DAWN04-S04-F01,04_dawn_of_the_dead_scene_audit.md,S04,F,安娜、肯尼斯及其他幸存者进入商场，发现商场内部已有安保人员控制。,Universal 官方简介；Plot Explained timeline；中。时间码：未核验。,中/待核,review,事实摘要由公开剧情材料与现有案例资料整理，需指定版看片确认。
+CLM-DAWN04-S04-I01,04_dawn_of_the_dead_scene_audit.md,S04,I,基地戏应在入口就建立准入规则和权力来源。,Universal 官方简介；Plot Explained timeline；中。时间码：未核验。,中/分析推断,review,戏剧功能属于分析解释，不是外部来源直接证明。
+CLM-DAWN04-S04-P01,04_dawn_of_the_dead_scene_audit.md,S04,P,不能把商场写成天然安全；要展示入口、视线、库存、能源和死角。,Universal 官方简介；Plot Explained timeline；中。时间码：未核验。,中/迁移假设,review,迁移原则需通过原创场景测试验证。
+CLM-DAWN04-S05-F01,04_dawn_of_the_dead_scene_audit.md,S05,F,商场短暂形成日常秩序；运货卡车带来新幸存者，并传来军事安全点失守的信息。,Plot Explained timeline；Universal 概述；中。时间码：未核验。,中/待核,review,事实摘要由公开剧情材料与现有案例资料整理，需指定版看片确认。
+CLM-DAWN04-S05-I01,04_dawn_of_the_dead_scene_audit.md,S05,I,每个新角色带来资源、信息或责任中的至少一项。,Plot Explained timeline；Universal 概述；中。时间码：未核验。,中/分析推断,review,戏剧功能属于分析解释，不是外部来源直接证明。
+CLM-DAWN04-S05-P01,04_dawn_of_the_dead_scene_audit.md,S05,P,若新人物没有功能，不要只为制造群像而增加。,Plot Explained timeline；Universal 概述；中。时间码：未核验。,中/迁移假设,review,迁移原则需通过原创场景测试验证。
+CLM-DAWN04-S06-F01,04_dawn_of_the_dead_scene_audit.md,S06,F,伤者转化让团队确认咬伤风险；Frank 被咬后，是否隔离和如何处置成为团队决策。,Plot Explained timeline；现有案例 Claim Ledger；中。时间码：未核验。,中/待核,review,事实摘要由公开剧情材料与现有案例资料整理，需指定版看片确认。
+CLM-DAWN04-S06-I01,04_dawn_of_the_dead_scene_audit.md,S06,I,让规则通过具体人物的代价获得情感重量。,Plot Explained timeline；现有案例 Claim Ledger；中。时间码：未核验。,中/分析推断,review,戏剧功能属于分析解释，不是外部来源直接证明。
+CLM-DAWN04-S06-P01,04_dawn_of_the_dead_scene_audit.md,S06,P,不要把感染者处置处理成无痛流程；决策应有后果。,Plot Explained timeline；现有案例 Claim Ledger；中。时间码：未核验。,中/迁移假设,review,迁移原则需通过原创场景测试验证。
+CLM-DAWN04-S07-F01,04_dawn_of_the_dead_scene_audit.md,S07,F,停电迫使幸存者进入地下车库处理发电机/寻找资源，遇到感染者并有人被咬。,Plot Explained timeline；DVD commentary 对隧道/停车场制作的辅助资料；中。时间码：未核验。,中/待核,review,事实摘要由公开剧情材料与现有案例资料整理，需指定版看片确认。
+CLM-DAWN04-S07-I01,04_dawn_of_the_dead_scene_audit.md,S07,I,基地故事要安排维护任务：电力、水、通风、医疗和防守。,Plot Explained timeline；DVD commentary 对隧道/停车场制作的辅助资料；中。时间码：未核验。,中/分析推断,review,戏剧功能属于分析解释，不是外部来源直接证明。
+CLM-DAWN04-S07-P01,04_dawn_of_the_dead_scene_audit.md,S07,P,别只写“停电很危险”；写清楚停电如何改变空间与行动。,Plot Explained timeline；DVD commentary 对隧道/停车场制作的辅助资料；中。时间码：未核验。,中/迁移假设,review,迁移原则需通过原创场景测试验证。
+CLM-DAWN04-S08-F01,04_dawn_of_the_dead_scene_audit.md,S08,F,Andre 隐瞒 Luda 的感染/怀孕风险，试图在团队不知情时自行处理，随后发生严重后果。,Plot Explained timeline；现有案例序列记录；中。时间码：未核验。,中/待核,review,事实摘要由公开剧情材料与现有案例资料整理，需指定版看片确认。
+CLM-DAWN04-S08-I01,04_dawn_of_the_dead_scene_audit.md,S08,I,最有力的基地冲突通常来自规则与亲密关系的正面相撞。,Plot Explained timeline；现有案例序列记录；中。时间码：未核验。,中/分析推断,review,戏剧功能属于分析解释，不是外部来源直接证明。
+CLM-DAWN04-S08-P01,04_dawn_of_the_dead_scene_audit.md,S08,P,不要把这条线归纳成抽象“人性自私”；要指出隐瞒信息与具体代价。,Plot Explained timeline；现有案例序列记录；中。时间码：未核验。,中/迁移假设,review,迁移原则需通过原创场景测试验证。
+CLM-DAWN04-S09-F01,04_dawn_of_the_dead_scene_audit.md,S09,F,团队悼念死者后，肯尼斯推动大家制定离开商场的方案，目标转向岛屿/水路。,Plot Explained timeline；中。时间码：未核验。,中/待核,review,事实摘要由公开剧情材料与现有案例资料整理，需指定版看片确认。
+CLM-DAWN04-S09-I01,04_dawn_of_the_dead_scene_audit.md,S09,I,当基地无法持续时，必须让故事明确宣布战略改变。,Plot Explained timeline；中。时间码：未核验。,中/分析推断,review,戏剧功能属于分析解释，不是外部来源直接证明。
+CLM-DAWN04-S09-P01,04_dawn_of_the_dead_scene_audit.md,S09,P,会议场景要体现谁提出方案、谁反对、根据什么信息决定。,Plot Explained timeline；中。时间码：未核验。,中/迁移假设,review,迁移原则需通过原创场景测试验证。
+CLM-DAWN04-S10-F01,04_dawn_of_the_dead_scene_audit.md,S10,F,幸存者改装车辆穿过感染区域前往码头，沿途遭遇尸群与车辆/通路障碍。,Plot Explained timeline；公开剧情梗概；中。时间码：未核验。,中/待核,review,事实摘要由公开剧情材料与现有案例资料整理，需指定版看片确认。
+CLM-DAWN04-S10-I01,04_dawn_of_the_dead_scene_audit.md,S10,I,动作高潮应调用前面建立的资源和分工，形成回收。,Plot Explained timeline；公开剧情梗概；中。时间码：未核验。,中/分析推断,review,戏剧功能属于分析解释，不是外部来源直接证明。
+CLM-DAWN04-S10-P01,04_dawn_of_the_dead_scene_audit.md,S10,P,场面越大越要维持空间地理清晰，否则观众只看到噪声。,Plot Explained timeline；公开剧情梗概；中。时间码：未核验。,中/迁移假设,review,迁移原则需通过原创场景测试验证。
+CLM-DAWN04-S11-F01,04_dawn_of_the_dead_scene_audit.md,S11,F,Michael 已被感染，在团队登船时选择留在外部/结束自己的参与。,Plot Explained timeline；中。时间码：未核验。,中/待核,review,事实摘要由公开剧情材料与现有案例资料整理，需指定版看片确认。
+CLM-DAWN04-S11-I01,04_dawn_of_the_dead_scene_audit.md,S11,I,牺牲场景要让人物拥有明确选择，而非单纯被剧情杀死。,Plot Explained timeline；中。时间码：未核验。,中/分析推断,review,戏剧功能属于分析解释，不是外部来源直接证明。
+CLM-DAWN04-S11-P01,04_dawn_of_the_dead_scene_audit.md,S11,P,不要把牺牲浪漫化成唯一正确选择；呈现情境限制。,Plot Explained timeline；中。时间码：未核验。,中/迁移假设,review,迁移原则需通过原创场景测试验证。
+CLM-DAWN04-S12-F01,04_dawn_of_the_dead_scene_audit.md,S12,F,片尾录像显示幸存者抵达岛屿后仍遭遇感染者，结局安全并不确定。,Plot Explained timeline；Universal 仅提供总括性剧情介绍；中。时间码：未核验。,中/待核,review,事实摘要由公开剧情材料与现有案例资料整理，需指定版看片确认。
+CLM-DAWN04-S12-I01,04_dawn_of_the_dead_scene_audit.md,S12,I,让结尾的安全感带有条件，不要用伪确定性强行收束。,Plot Explained timeline；Universal 仅提供总括性剧情介绍；中。时间码：未核验。,中/分析推断,review,戏剧功能属于分析解释，不是外部来源直接证明。
+CLM-DAWN04-S12-P01,04_dawn_of_the_dead_scene_audit.md,S12,P,若前面没有建立录像设备，片尾媒介切换会显突兀。,Plot Explained timeline；Universal 仅提供总括性剧情介绍；中。时间码：未核验。,中/迁移假设,review,迁移原则需通过原创场景测试验证。
+CLM-WWZ-S01-F01,05_world_war_z_scene_audit.md,S01,F,Gerry 与家人被困交通流，街头感染者袭击使城市秩序快速瓦解。,Paramount 官方简介；Plot Explained timeline；中。时间码：未核验。,中/待核,review,事实摘要由公开剧情材料与现有案例资料整理，需指定版看片确认。
+CLM-WWZ-S01-I01,05_world_war_z_scene_audit.md,S01,I,宏观世界观要从主角可触及的局部危机进入。,Paramount 官方简介；Plot Explained timeline；中。时间码：未核验。,中/分析推断,review,戏剧功能属于分析解释，不是外部来源直接证明。
+CLM-WWZ-S01-P01,05_world_war_z_scene_audit.md,S01,P,群体灾难镜头必须同时保留家庭成员位置和目标。,Paramount 官方简介；Plot Explained timeline；中。时间码：未核验。,中/迁移假设,review,迁移原则需通过原创场景测试验证。
+CLM-WWZ-S02-F01,05_world_war_z_scene_audit.md,S02,F,一家人躲入临时住所，短暂得到遮蔽，但局势迫使他们继续转移。,Plot Explained timeline；Paramount 官方简介；中。时间码：未核验。,中/待核,review,事实摘要由公开剧情材料与现有案例资料整理，需指定版看片确认。
+CLM-WWZ-S02-I01,05_world_war_z_scene_audit.md,S02,I,让主角的过去技能/人脉成为剧情资源，同时附带代价。,Plot Explained timeline；Paramount 官方简介；中。时间码：未核验。,中/分析推断,review,戏剧功能属于分析解释，不是外部来源直接证明。
+CLM-WWZ-S02-P01,05_world_war_z_scene_audit.md,S02,P,外部救援不能成为无成本解围，要让其产生债务或任务条件。,Plot Explained timeline；Paramount 官方简介；中。时间码：未核验。,中/迁移假设,review,迁移原则需通过原创场景测试验证。
+CLM-WWZ-S03-F01,05_world_war_z_scene_audit.md,S03,F,在海军平台上，Gerry 获得全球调查任务；家人能否继续留在相对安全处与他是否合作挂钩。,Paramount 官方简介；Plot Explained timeline；Vanity Fair 对剧本重写背景；中。时间码：未核验。,中/待核,review,事实摘要由公开剧情材料与现有案例资料整理，需指定版看片确认。
+CLM-WWZ-S03-I01,05_world_war_z_scene_audit.md,S03,I,任务指派要有强制条件、私人代价和可衡量目标。,Paramount 官方简介；Plot Explained timeline；Vanity Fair 对剧本重写背景；中。时间码：未核验。,中/分析推断,review,戏剧功能属于分析解释，不是外部来源直接证明。
+CLM-WWZ-S03-P01,05_world_war_z_scene_audit.md,S03,P,“拯救世界”太抽象；始终让主角知道任务与家人安全的联系。,Paramount 官方简介；Plot Explained timeline；Vanity Fair 对剧本重写背景；中。时间码：未核验。,中/迁移假设,review,迁移原则需通过原创场景测试验证。
+CLM-WWZ-S04-F01,05_world_war_z_scene_audit.md,S04,F,Gerry 和科学家抵达韩国军事基地，试图查找早期疫情信息，基地马上遭遇袭击。,Plot Explained timeline；Paramount 官方影片页；中。时间码：未核验。,中/待核,review,事实摘要由公开剧情材料与现有案例资料整理，需指定版看片确认。
+CLM-WWZ-S04-I01,05_world_war_z_scene_audit.md,S04,I,地点转场必须更换人物可用的信息渠道和障碍类型。,Plot Explained timeline；Paramount 官方影片页；中。时间码：未核验。,中/分析推断,review,戏剧功能属于分析解释，不是外部来源直接证明。
+CLM-WWZ-S04-P01,05_world_war_z_scene_audit.md,S04,P,专家角色退场若只是方便剧情，需让其死亡成为任务代价而非随机事件。,Plot Explained timeline；Paramount 官方影片页；中。时间码：未核验。,中/迁移假设,review,迁移原则需通过原创场景测试验证。
+CLM-WWZ-S05-F01,05_world_war_z_scene_audit.md,S05,F,Gerry 从基地人员/情报线索中获得下一站建议。,Plot Explained timeline；中。时间码：未核验。,中/待核,review,事实摘要由公开剧情材料与现有案例资料整理，需指定版看片确认。
+CLM-WWZ-S05-I01,05_world_war_z_scene_audit.md,S05,I,每个地点结束时必须留下下一地点的因果钥匙。,Plot Explained timeline；中。时间码：未核验。,中/分析推断,review,戏剧功能属于分析解释，不是外部来源直接证明。
+CLM-WWZ-S05-P01,05_world_war_z_scene_audit.md,S05,P,如果观众无法复述为什么去下一站，地点链就会像拼盘。,Plot Explained timeline；中。时间码：未核验。,中/迁移假设,review,迁移原则需通过原创场景测试验证。
+CLM-WWZ-S06-F01,05_world_war_z_scene_audit.md,S06,F,Gerry 了解城墙防御和幸存者接纳系统，暂时看到一个成功建立防线的城市。,Plot Explained timeline；Paramount 官方剧情概要；中。时间码：未核验。,中/待核,review,事实摘要由公开剧情材料与现有案例资料整理，需指定版看片确认。
+CLM-WWZ-S06-I01,05_world_war_z_scene_audit.md,S06,I,建立规则后再用未考虑的变量突破规则。,Plot Explained timeline；Paramount 官方剧情概要；中。时间码：未核验。,中/分析推断,review,戏剧功能属于分析解释，不是外部来源直接证明。
+CLM-WWZ-S06-P01,05_world_war_z_scene_audit.md,S06,P,不要仅靠“丧尸很多”解释城墙失守；需要明确传播/声音/人群机制。,Plot Explained timeline；Paramount 官方剧情概要；中。时间码：未核验。,中/迁移假设,review,迁移原则需通过原创场景测试验证。
+CLM-WWZ-S07-F01,05_world_war_z_scene_audit.md,S07,F,Gerry 注意到感染者忽略一个明显不健康的男孩；逃离中 Segen 被咬，Gerry 采取截肢行动。,Plot Explained timeline；中。时间码：未核验。,中/待核,review,事实摘要由公开剧情材料与现有案例资料整理，需指定版看片确认。
+CLM-WWZ-S07-I01,05_world_war_z_scene_audit.md,S07,I,最好让发现与救援发生在同一事件链中，避免纯对白发现。,Plot Explained timeline；中。时间码：未核验。,中/分析推断,review,戏剧功能属于分析解释，不是外部来源直接证明。
+CLM-WWZ-S07-P01,05_world_war_z_scene_audit.md,S07,P,“看到一个例外”只能是线索，不能立刻等于已验证规律。,Plot Explained timeline；中。时间码：未核验。,中/迁移假设,review,迁移原则需通过原创场景测试验证。
+CLM-WWZ-S08-F01,05_world_war_z_scene_audit.md,S08,F,飞机上有感染者突破，舱内空间转成高压封闭灾难，最终迫降/坠毁。,Plot Explained timeline；中。时间码：未核验。,中/待核,review,事实摘要由公开剧情材料与现有案例资料整理，需指定版看片确认。
+CLM-WWZ-S08-I01,05_world_war_z_scene_audit.md,S08,I,大场面之后用空间缩小重建恐惧，不要一直只加规模。,Plot Explained timeline；中。时间码：未核验。,中/分析推断,review,戏剧功能属于分析解释，不是外部来源直接证明。
+CLM-WWZ-S08-P01,05_world_war_z_scene_audit.md,S08,P,机舱事件必须解释感染者如何上机以及角色如何生还。,Plot Explained timeline；中。时间码：未核验。,中/迁移假设,review,迁移原则需通过原创场景测试验证。
+CLM-WWZ-S09-F01,05_world_war_z_scene_audit.md,S09,F,Gerry 苏醒并向研究人员提出：感染者似乎忽略某些已经不适合成为宿主的人。,Plot Explained timeline；Paramount 资料仅作基础信息；中。时间码：未核验。,中/待核,review,事实摘要由公开剧情材料与现有案例资料整理，需指定版看片确认。
+CLM-WWZ-S09-I01,05_world_war_z_scene_audit.md,S09,I,核心发现应经历观察—假设—实验—验证四步。,Plot Explained timeline；Paramount 资料仅作基础信息；中。时间码：未核验。,中/分析推断,review,戏剧功能属于分析解释，不是外部来源直接证明。
+CLM-WWZ-S09-P01,05_world_war_z_scene_audit.md,S09,P,不要把推测包装成已知医学事实；在剧情中也应呈现验证风险。,Plot Explained timeline；Paramount 资料仅作基础信息；中。时间码：未核验。,中/迁移假设,review,迁移原则需通过原创场景测试验证。
+CLM-WWZ-S10-F01,05_world_war_z_scene_audit.md,S10,F,Gerry 进入病原体储存区，选择一种能让自己表现为不适宜宿主的病原体并注射，感染者随后忽略他。,Plot Explained timeline；Paramount 结尾简介需与成片区分；中。时间码：未核验。,中/待核,review,事实摘要由公开剧情材料与现有案例资料整理，需指定版看片确认。
+CLM-WWZ-S10-I01,05_world_war_z_scene_audit.md,S10,I,最终答案要由高代价行动证明，而不只是说明。,Plot Explained timeline；Paramount 结尾简介需与成片区分；中。时间码：未核验。,中/分析推断,review,戏剧功能属于分析解释，不是外部来源直接证明。
+CLM-WWZ-S10-P01,05_world_war_z_scene_audit.md,S10,P,不要称之为疫苗或治愈；它是降低感染者识别概率的伪装策略。,Plot Explained timeline；Paramount 结尾简介需与成片区分；中。时间码：未核验。,中/迁移假设,review,迁移原则需通过原创场景测试验证。
+CLM-WWZ-S11-F01,05_world_war_z_scene_audit.md,S11,F,Gerry 与家人重聚，策略成为后续人类防御的一部分。,Paramount 官方简介；Plot Explained timeline；中。时间码：未核验。,中/待核,review,事实摘要由公开剧情材料与现有案例资料整理，需指定版看片确认。
+CLM-WWZ-S11-I01,05_world_war_z_scene_audit.md,S11,I,结局可以解决人物当前目标而保留世界级问题。,Paramount 官方简介；Plot Explained timeline；中。时间码：未核验。,中/分析推断,review,戏剧功能属于分析解释，不是外部来源直接证明。
+CLM-WWZ-S11-P01,05_world_war_z_scene_audit.md,S11,P,避免把“找到了办法”误写为灾难已经终结。,Paramount 官方简介；Plot Explained timeline；中。时间码：未核验。,中/迁移假设,review,迁移原则需通过原创场景测试验证。
+CLM-BUSAN-S01-F01,06_train_to_busan_scene_audit.md,S01,F,货运车辆经过被消毒的区域，司机撞到鹿后离开，鹿重新活动。,Save the Cat Beat Sheet；Plot Explained timeline；中。时间码：未核验。,中/待核,review,事实摘要由公开剧情材料与现有案例资料整理，需指定版看片确认。
+CLM-BUSAN-S01-I01,06_train_to_busan_scene_audit.md,S01,I,开场异常不必解释所有规则，只需建立危险类型。,Save the Cat Beat Sheet；Plot Explained timeline；中。时间码：未核验。,中/分析推断,review,戏剧功能属于分析解释，不是外部来源直接证明。
+CLM-BUSAN-S01-P01,06_train_to_busan_scene_audit.md,S01,P,不要让开场预兆与主线完全无关；它应在主题/规则上呼应后文。,Save the Cat Beat Sheet；Plot Explained timeline；中。时间码：未核验。,中/迁移假设,review,迁移原则需通过原创场景测试验证。
+CLM-BUSAN-S02-F01,06_train_to_busan_scene_audit.md,S02,F,石宇因工作未能理解女儿需求，礼物选择失误；看到女儿演唱会视频后决定陪她去釜山。,Save the Cat Beat Sheet；Plot Explained timeline；中偏高。时间码：未核验。,中/待核,review,事实摘要由公开剧情材料与现有案例资料整理，需指定版看片确认。
+CLM-BUSAN-S02-I01,06_train_to_busan_scene_audit.md,S02,I,让角色缺陷先通过一个小事件显形，再进入大类型事件。,Save the Cat Beat Sheet；Plot Explained timeline；中偏高。时间码：未核验。,中/分析推断,review,戏剧功能属于分析解释，不是外部来源直接证明。
+CLM-BUSAN-S02-P01,06_train_to_busan_scene_audit.md,S02,P,女儿不是只为主角成长服务；要让她有清晰需求与判断。,Save the Cat Beat Sheet；Plot Explained timeline；中偏高。时间码：未核验。,中/迁移假设,review,迁移原则需通过原创场景测试验证。
+CLM-BUSAN-S03-F01,06_train_to_busan_scene_audit.md,S03,F,石宇、秀安及尚华/成景、棒球队、老人、常务等乘客进入列车。,Save the Cat；Plot Explained timeline；Cannes 官方简介；中。时间码：未核验。,中/待核,review,事实摘要由公开剧情材料与现有案例资料整理，需指定版看片确认。
+CLM-BUSAN-S03-I01,06_train_to_busan_scene_audit.md,S03,I,群像介绍应与空间路线、职业/身份和潜在价值差异结合。,Save the Cat；Plot Explained timeline；Cannes 官方简介；中。时间码：未核验。,中/分析推断,review,戏剧功能属于分析解释，不是外部来源直接证明。
+CLM-BUSAN-S03-P01,06_train_to_busan_scene_audit.md,S03,P,人物过多会造成信息负担；应给每人一个可辨认的行为记忆点。,Save the Cat；Plot Explained timeline；Cannes 官方简介；中。时间码：未核验。,中/迁移假设,review,迁移原则需通过原创场景测试验证。
+CLM-BUSAN-S04-F01,06_train_to_busan_scene_audit.md,S04,F,受伤女子登上列车并发生转化，攻击乘务员，感染在车厢内快速扩散。,Save the Cat；Plot Explained timeline；中偏高。时间码：未核验。,中/待核,review,事实摘要由公开剧情材料与现有案例资料整理，需指定版看片确认。
+CLM-BUSAN-S04-I01,06_train_to_busan_scene_audit.md,S04,I,引爆事件要打断日常目标，并迫使主角作出新行动。,Save the Cat；Plot Explained timeline；中偏高。时间码：未核验。,中/分析推断,review,戏剧功能属于分析解释，不是外部来源直接证明。
+CLM-BUSAN-S04-P01,06_train_to_busan_scene_audit.md,S04,P,规则要尽快通过可见后果让观众理解，不能依赖长解释。,Save the Cat；Plot Explained timeline；中偏高。时间码：未核验。,中/迁移假设,review,迁移原则需通过原创场景测试验证。
+CLM-BUSAN-S05-F01,06_train_to_busan_scene_audit.md,S05,F,秀安躲避感染，石宇醒来后发现她不在身边，开始寻找。,Plot Explained timeline；Save the Cat；中。时间码：未核验。,中/待核,review,事实摘要由公开剧情材料与现有案例资料整理，需指定版看片确认。
+CLM-BUSAN-S05-I01,06_train_to_busan_scene_audit.md,S05,I,在灾难场景中保持一个清楚、可重复的主角目标。,Plot Explained timeline；Save the Cat；中。时间码：未核验。,中/分析推断,review,戏剧功能属于分析解释，不是外部来源直接证明。
+CLM-BUSAN-S05-P01,06_train_to_busan_scene_audit.md,S05,P,别让“到处跑”代替有目标的搜索；每段移动应逼近或远离目标。,Plot Explained timeline；Save the Cat；中。时间码：未核验。,中/迁移假设,review,迁移原则需通过原创场景测试验证。
+CLM-BUSAN-S06-F01,06_train_to_busan_scene_audit.md,S06,F,幸存者关闭车门并尝试遮挡车窗，利用门和视线限制争取短暂安全。,Save the Cat Beat Sheet；Plot Explained timeline；中。时间码：未核验。,中/待核,review,事实摘要由公开剧情材料与现有案例资料整理，需指定版看片确认。
+CLM-BUSAN-S06-I01,06_train_to_busan_scene_audit.md,S06,I,一条规则必须能被角色用于策略，而不是只当设定。,Save the Cat Beat Sheet；Plot Explained timeline；中。时间码：未核验。,中/分析推断,review,戏剧功能属于分析解释，不是外部来源直接证明。
+CLM-BUSAN-S06-P01,06_train_to_busan_scene_audit.md,S06,P,规则不能万能；每次利用都应有代价或适用范围。,Save the Cat Beat Sheet；Plot Explained timeline；中。时间码：未核验。,中/迁移假设,review,迁移原则需通过原创场景测试验证。
+CLM-BUSAN-S07-F01,06_train_to_busan_scene_audit.md,S07,F,石宇、尚华等人决定穿过受感染车厢，与其他幸存者重新会合。,Save the Cat Beat Sheet；Plot Explained timeline；中。时间码：未核验。,中/待核,review,事实摘要由公开剧情材料与现有案例资料整理，需指定版看片确认。
+CLM-BUSAN-S07-I01,06_train_to_busan_scene_audit.md,S07,I,动作场景必须围绕“谁要到哪里、为什么、谁承担风险”组织。,Save the Cat Beat Sheet；Plot Explained timeline；中。时间码：未核验。,中/分析推断,review,戏剧功能属于分析解释，不是外部来源直接证明。
+CLM-BUSAN-S07-P01,06_train_to_busan_scene_audit.md,S07,P,不能只描述打斗过程；要指出每个动作如何改变位置和关系。,Save the Cat Beat Sheet；Plot Explained timeline；中。时间码：未核验。,中/迁移假设,review,迁移原则需通过原创场景测试验证。
+CLM-BUSAN-S08-F01,06_train_to_busan_scene_audit.md,S08,F,列车在大田停靠，乘客下车期待军方救援，却发现站内秩序已崩溃，感染者威胁迫近。,Save the Cat Beat Sheet；Plot Explained；IMDb/地点资料辅助；中偏高。时间码：未核验。,中/待核,review,事实摘要由公开剧情材料与现有案例资料整理，需指定版看片确认。
+CLM-BUSAN-S08-I01,06_train_to_busan_scene_audit.md,S08,I,希望破灭要由旧信息失效来触发，最好与角色决定有关。,Save the Cat Beat Sheet；Plot Explained；IMDb/地点资料辅助；中偏高。时间码：未核验。,中/分析推断,review,戏剧功能属于分析解释，不是外部来源直接证明。
+CLM-BUSAN-S08-P01,06_train_to_busan_scene_audit.md,S08,P,不要与东大邱的轨道受阻/机车切换混为一场；两者在叙事功能上不同。,Save the Cat Beat Sheet；Plot Explained；IMDb/地点资料辅助；中偏高。时间码：未核验。,中/迁移假设,review,迁移原则需通过原创场景测试验证。
+CLM-BUSAN-S09-F01,06_train_to_busan_scene_audit.md,S09,F,幸存者在车厢之间穿行，石宇与尚华等人试图回到秀安和成景所在车厢。,Plot Explained timeline；Save the Cat Beat Sheet；中。时间码：未核验。,中/待核,review,事实摘要由公开剧情材料与现有案例资料整理，需指定版看片确认。
+CLM-BUSAN-S09-I01,06_train_to_busan_scene_audit.md,S09,I,给观众稳定空间地图，才能让复杂动作具有可读性。,Plot Explained timeline；Save the Cat Beat Sheet；中。时间码：未核验。,中/分析推断,review,戏剧功能属于分析解释，不是外部来源直接证明。
+CLM-BUSAN-S09-P01,06_train_to_busan_scene_audit.md,S09,P,时间码和具体车厢编号待指定版本复核。,Plot Explained timeline；Save the Cat Beat Sheet；中。时间码：未核验。,中/迁移假设,review,迁移原则需通过原创场景测试验证。
+CLM-BUSAN-S10-F01,06_train_to_busan_scene_audit.md,S10,F,归来的幸存者被其他乘客怀疑感染，常务推动排斥并阻止开门。,学术场景协议摘录；Plot Explained；Save the Cat；中。时间码：未核验。,中/待核,review,事实摘要由公开剧情材料与现有案例资料整理，需指定版看片确认。
+CLM-BUSAN-S10-I01,06_train_to_busan_scene_audit.md,S10,I,准入场景应让双方风险都合理，冲突才有复杂度。,学术场景协议摘录；Plot Explained；Save the Cat；中。时间码：未核验。,中/分析推断,review,戏剧功能属于分析解释，不是外部来源直接证明。
+CLM-BUSAN-S10-P01,06_train_to_busan_scene_audit.md,S10,P,避免把车内乘客写成单纯愚蠢；展示恐惧和信息不完整。,学术场景协议摘录；Plot Explained；Save the Cat；中。时间码：未核验。,中/迁移假设,review,迁移原则需通过原创场景测试验证。
+CLM-BUSAN-S11-F01,06_train_to_busan_scene_audit.md,S11,F,尚华为保护其他人留下阻挡感染者；老姊妹的遭遇加深对排斥行为的愤怒，后续引发群体崩溃。,学术场景协议摘录；Save the Cat；公开剧情梗概；中偏低。时间码：未核验。,中/待核,review,事实摘要由公开剧情材料与现有案例资料整理，需指定版看片确认。
+CLM-BUSAN-S11-I01,06_train_to_busan_scene_audit.md,S11,I,牺牲应改变团队结构、资源和后续决策，而不只是制造泪点。,学术场景协议摘录；Save the Cat；公开剧情梗概；中偏低。时间码：未核验。,中/分析推断,review,戏剧功能属于分析解释，不是外部来源直接证明。
+CLM-BUSAN-S11-P01,06_train_to_busan_scene_audit.md,S11,P,需要在成片复核老姊妹具体行为发生顺序与动机表达，避免过度简化。,学术场景协议摘录；Save the Cat；公开剧情梗概；中偏低。时间码：未核验。,中/迁移假设,review,迁移原则需通过原创场景测试验证。
+CLM-BUSAN-S12-F01,06_train_to_busan_scene_audit.md,S12,F,常务和支持者要求刚经历危险的人被隔离；恐惧进一步导致错误决策，尸群进入安全车厢。,Save the Cat Beat Sheet；学术场景协议摘录；现有案例 Claim Ledger；中。时间码：未核验。,中/待核,review,事实摘要由公开剧情材料与现有案例资料整理，需指定版看片确认。
+CLM-BUSAN-S12-I01,06_train_to_busan_scene_audit.md,S12,I,反派行为必须改变资源分配和空间规则。,Save the Cat Beat Sheet；学术场景协议摘录；现有案例 Claim Ledger；中。时间码：未核验。,中/分析推断,review,戏剧功能属于分析解释，不是外部来源直接证明。
+CLM-BUSAN-S12-P01,06_train_to_busan_scene_audit.md,S12,P,不能把所有拒绝隔离行为都等同于纯恶意；要追踪角色信息和利益。,Save the Cat Beat Sheet；学术场景协议摘录；现有案例 Claim Ledger；中。时间码：未核验。,中/迁移假设,review,迁移原则需通过原创场景测试验证。
+CLM-BUSAN-S13-F01,06_train_to_busan_scene_audit.md,S13,F,列车在东大邱附近因轨道阻塞停下，司机下车寻找替代机车，乘客面临再次换乘/转移。,Save the Cat Beat Sheet；IMDb 拍摄地信息；路线资料辅助；中。时间码：未核验。,中/待核,review,事实摘要由公开剧情材料与现有案例资料整理，需指定版看片确认。
+CLM-BUSAN-S13-I01,06_train_to_busan_scene_audit.md,S13,I,旅程故事的最后关卡应改变交通规则或行动条件。,Save the Cat Beat Sheet；IMDb 拍摄地信息；路线资料辅助；中。时间码：未核验。,中/分析推断,review,戏剧功能属于分析解释，不是外部来源直接证明。
+CLM-BUSAN-S13-P01,06_train_to_busan_scene_audit.md,S13,P,区分大田站安全幻灭与东大邱轨道阻塞，不要把两处压成同一“站点危机”。,Save the Cat Beat Sheet；IMDb 拍摄地信息；路线资料辅助；中。时间码：未核验。,中/迁移假设,review,迁移原则需通过原创场景测试验证。
+CLM-BUSAN-S14-F01,06_train_to_busan_scene_audit.md,S14,F,失控/燃烧列车造成新的撞击和封锁，幸存者被困于车厢残骸；流浪汉和尚宇等人的选择让秀安与成景得以继续前进。,Save the Cat Beat Sheet；Plot Explained timeline；中。时间码：未核验。,中/待核,review,事实摘要由公开剧情材料与现有案例资料整理，需指定版看片确认。
+CLM-BUSAN-S14-I01,06_train_to_busan_scene_audit.md,S14,I,最后选择要由此前多个低代价选择和关系建立支撑。,Save the Cat Beat Sheet；Plot Explained timeline；中。时间码：未核验。,中/分析推断,review,戏剧功能属于分析解释，不是外部来源直接证明。
+CLM-BUSAN-S14-P01,06_train_to_busan_scene_audit.md,S14,P,对牺牲人物要分开分析，不能把所有牺牲合并成单一“煽情高潮”。,Save the Cat Beat Sheet；Plot Explained timeline；中。时间码：未核验。,中/迁移假设,review,迁移原则需通过原创场景测试验证。
+CLM-BUSAN-S15-F01,06_train_to_busan_scene_audit.md,S15,F,秀安与成景接近军方警戒区域，秀安唱起开头未完成的歌曲，士兵得以辨认她们并停止射击。,Plot Explained timeline；Save the Cat Beat Sheet；Cannes 官方简介；中。时间码：未核验。,中/待核,review,事实摘要由公开剧情材料与现有案例资料整理，需指定版看片确认。
+CLM-BUSAN-S15-I01,06_train_to_busan_scene_audit.md,S15,I,首尾回收最好既完成情绪，也产生具体剧情功能。,Plot Explained timeline；Save the Cat Beat Sheet；Cannes 官方简介；中。时间码：未核验。,中/分析推断,review,戏剧功能属于分析解释，不是外部来源直接证明。
+CLM-BUSAN-S15-P01,06_train_to_busan_scene_audit.md,S15,P,须核实具体歌段和军方反应镜头时间，不在未看片情况下写镜头号。,Plot Explained timeline；Save the Cat Beat Sheet；Cannes 官方简介；中。时间码：未核验。,中/迁移假设,review,迁移原则需通过原创场景测试验证。
