@@ -2,7 +2,7 @@
 from pathlib import Path
 import subprocess,sys,json
 ROOT=Path(__file__).resolve().parents[1]
-commands=[[sys.executable,str(ROOT/'tests/run_v1_8_0_regression.py')],[sys.executable,str(ROOT/'skills/story-structure-design/ssi/tests/ssi_regression.py')]]
+commands=[[sys.executable,str(ROOT/'tests/run_v1_8_0_regression.py')],[sys.executable,str(ROOT/'skills/story-structure-design/ssi/tests/ssi_regression.py')],[sys.executable,str(ROOT/'tests/repo_consistency.py')]]
 results=[]
 for cmd in commands:
  r=subprocess.run(cmd,capture_output=True,text=True)

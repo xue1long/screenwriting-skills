@@ -2,8 +2,8 @@
   "package": "AI 编剧知识库与开发系统 v1.8.0",
   "sample": "《收到》60秒职场喜剧",
   "test_type": "offline executable package/static/artifact regression; no live LLM runtime invocation",
-  "passed": 67,
-  "total": 67,
+  "passed": 70,
+  "total": 70,
   "failed": [],
   "checks": [
     {
@@ -119,77 +119,92 @@
     {
       "check": "orchestrator_workflow_exists:workflows/develop_story_core.md",
       "pass": true,
-      "detail": "E:\\002-Pr\\编剧SKILL\\skills\\screenplay-development-orchestrator\\workflows\\develop_story_core.md"
+      "detail": "workflows/develop_story_core.md"
     },
     {
       "check": "orchestrator_workflow_exists:workflows/develop_structure.md",
       "pass": true,
-      "detail": "E:\\002-Pr\\编剧SKILL\\skills\\screenplay-development-orchestrator\\workflows\\develop_structure.md"
+      "detail": "workflows/develop_structure.md"
     },
     {
       "check": "orchestrator_workflow_exists:workflows/develop_characters.md",
       "pass": true,
-      "detail": "E:\\002-Pr\\编剧SKILL\\skills\\screenplay-development-orchestrator\\workflows\\develop_characters.md"
+      "detail": "workflows/develop_characters.md"
     },
     {
       "check": "orchestrator_workflow_exists:workflows/dialogue_and_format.md",
       "pass": true,
-      "detail": "E:\\002-Pr\\编剧SKILL\\skills\\screenplay-development-orchestrator\\workflows\\dialogue_and_format.md"
+      "detail": "workflows/dialogue_and_format.md"
     },
     {
       "check": "orchestrator_workflow_exists:workflows/full_script_review.md",
       "pass": true,
-      "detail": "E:\\002-Pr\\编剧SKILL\\skills\\screenplay-development-orchestrator\\workflows\\full_script_review.md"
+      "detail": "workflows/full_script_review.md"
     },
     {
       "check": "orchestrator_workflow_exists:workflows/revision_management.md",
       "pass": true,
-      "detail": "E:\\002-Pr\\编剧SKILL\\skills\\screenplay-development-orchestrator\\workflows\\revision_management.md"
+      "detail": "workflows/revision_management.md"
     },
     {
       "check": "orchestrator_workflow_exists:workflows/project_pipeline.md",
       "pass": true,
-      "detail": "E:\\002-Pr\\编剧SKILL\\skills\\screenplay-development-orchestrator\\workflows\\project_pipeline.md"
+      "detail": "workflows/project_pipeline.md"
     },
     {
       "check": "orchestrator_workflow_exists:workflows/develop_story_core.md",
       "pass": true,
-      "detail": "E:\\002-Pr\\编剧SKILL\\skills\\screenplay-development-orchestrator\\workflows\\develop_story_core.md"
+      "detail": "workflows/develop_story_core.md"
+    },
+    {
+      "check": "orchestrator_workflow_exists:workflows/develop_structure.md",
+      "pass": true,
+      "detail": "workflows/develop_structure.md"
+    },
+    {
+      "check": "orchestrator_workflow_exists:workflows/develop_characters.md",
+      "pass": true,
+      "detail": "workflows/develop_characters.md"
+    },
+    {
+      "check": "orchestrator_workflow_exists:workflows/dialogue_and_format.md",
+      "pass": true,
+      "detail": "workflows/dialogue_and_format.md"
     },
     {
       "check": "orchestrator_workflow_exists:workflows/full_script_review.md",
       "pass": true,
-      "detail": "E:\\002-Pr\\编剧SKILL\\skills\\screenplay-development-orchestrator\\workflows\\full_script_review.md"
+      "detail": "workflows/full_script_review.md"
     },
     {
       "check": "orchestrator_workflow_exists:workflows/integration_and_conflict_resolution.md",
       "pass": true,
-      "detail": "E:\\002-Pr\\编剧SKILL\\skills\\screenplay-development-orchestrator\\workflows\\integration_and_conflict_resolution.md"
+      "detail": "workflows/integration_and_conflict_resolution.md"
     },
     {
       "check": "orchestrator_workflow_exists:workflows/project_pipeline.md",
       "pass": true,
-      "detail": "E:\\002-Pr\\编剧SKILL\\skills\\screenplay-development-orchestrator\\workflows\\project_pipeline.md"
+      "detail": "workflows/project_pipeline.md"
     },
     {
       "check": "orchestrator_workflow_exists:workflows/project_intake_and_routing.md",
       "pass": true,
-      "detail": "E:\\002-Pr\\编剧SKILL\\skills\\screenplay-development-orchestrator\\workflows\\project_intake_and_routing.md"
+      "detail": "workflows/project_intake_and_routing.md"
     },
     {
       "check": "orchestrator_workflow_exists:workflows/integration_and_conflict_resolution.md",
       "pass": true,
-      "detail": "E:\\002-Pr\\编剧SKILL\\skills\\screenplay-development-orchestrator\\workflows\\integration_and_conflict_resolution.md"
+      "detail": "workflows/integration_and_conflict_resolution.md"
     },
     {
       "check": "orchestrator_workflow_exists:workflows/full_script_review.md",
       "pass": true,
-      "detail": "E:\\002-Pr\\编剧SKILL\\skills\\screenplay-development-orchestrator\\workflows\\full_script_review.md"
+      "detail": "workflows/full_script_review.md"
     },
     {
       "check": "orchestrator_workflow_exists:workflows/revision_management.md",
       "pass": true,
-      "detail": "E:\\002-Pr\\编剧SKILL\\skills\\screenplay-development-orchestrator\\workflows\\revision_management.md"
+      "detail": "workflows/revision_management.md"
     },
     {
       "check": "workflow_count:story_structure",

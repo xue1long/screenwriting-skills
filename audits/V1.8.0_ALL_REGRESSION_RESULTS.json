@@ -8,6 +8,10 @@
     {
       "command": "ssi_regression.py",
       "returncode": 0
+    },
+    {
+      "command": "repo_consistency.py",
+      "returncode": 0
     }
   ]
 }

@@ -14,7 +14,7 @@
 3. 混合类型或主次不清时加载 `ssi/engine/hybrid_type_rules.md`。
 4. 按主类型加载一张策略卡；辅助类型最多再加载两张。
 5. 所有任务加载 `ssi/validators/universal_structure_gate.md`；再加载 `ssi/validators/genre_promise_gate.md`。
-6. 策略卡：`ssi/strategies/comedy.md`、`mystery.md`、`horror.md`、`revenge.md`、`survival_adventure.md`、`romance_emotional.md`。
+6. 策略卡：`ssi/strategies/comedy.md`、`ssi/strategies/mystery.md`、`ssi/strategies/horror.md`、`ssi/strategies/revenge.md`、`ssi/strategies/survival_adventure.md`、`ssi/strategies/romance_emotional.md`。
 
 ## 最小加载规则
 - 不把题材当类型；职场/仙侠/末日是题材，喜剧/悬疑/恐怖等是观众体验承诺。

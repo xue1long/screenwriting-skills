@@ -13,4 +13,4 @@
 - 《收到》故事约束、人物弧光、场景道具、关键选择、对白回扣与跨 Skill 接口不变量。
 
 ## 测试边界
-`tests/run_v1_7_2_regression.py` 是可执行的包级静态与工件回归，不调用外部模型，也不代表部署后的 agent-to-agent Skill runtime 测试。60 秒仍需实拍或按最终剪辑版本计时。
+v1.7.2 的原回归脚本（tests/run_v1_7_2_regression.py）是当时执行用的包级静态与工件回归，不调用外部模型，也不代表部署后的 agent-to-agent Skill runtime 测试。60 秒仍需实拍或按最终剪辑版本计时。该脚本在 v1.8.0 一致性整理中移除，历史结果不再由当前仓库复现；当前包级回归见 `tests/run_v1_8_0_regression.py`。

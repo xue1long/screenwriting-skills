@@ -21,13 +21,20 @@
 
 新增策略卡须提供唯一 ID、状态、来源和证据引用。`draft` 卡保持草稿状态，除非正式晋级门槛已完成并有可审阅记录。HOR-MECH-01 至 HOR-MECH-04 当前为 `draft` 且 `promotion_blocked = true`；贡献不得擅自改变该状态。不得补造原始 18 张类型策略卡。
 
+## 路径约定
+
+- `skills/<skill>/` 内的反引号路径一律以当前 Markdown 文件所在目录为基准解析。
+- 仓库根目录及其他顶层目录（`cases/`、`modules/`、`workflows/`、`techniques/`、`standards/`、`templates/`、`tests/`、`audits/`、`scene_audits/`、`research/`）中的反引号路径以仓库根目录为基准，也允许相对当前文件目录解析（例如 `cases/` 内指向上级 `scene_audits/` 目录的引用）。
+- Markdown 链接按标准相对当前文件解析。
+- 新增或修改引用后运行 `python tests/repo_consistency.py`，不得留断链。
+
 ## 测试与引用
 
-- 修改 SSI 或包级验证逻辑时运行 `python tests/run_v1_8_0_all_regressions.py`。
+- 修改 SSI 或包级验证逻辑时运行 `python tests/run_v1_8_0_all_regressions.py`（含 `tests/repo_consistency.py` 仓库一致性检查）。
 - 更新 Markdown、JSON 或模板引用时检查所有相对路径；JSON 文件须保持有效语法。
 - 测试应覆盖行为差异或明确不变量，不要为了通过而删除失败用例。
 - 测试结果应说明脚本、结果和限制；离线静态/样本测试不能表述成真实 Agent 运行时测试。
 
 ## 提交变更
 
-提交应聚焦、可复核，说明变更动机、受影响模块、验证结果及未解决问题。不要包含 `.staging/`、恢复包、个人路径、密钥、coder 冻结提交或不相关 ZIP。项目目前没有确认的开源许可证；公开贡献和再分发条件需待维护者补充许可证及发布政策。
+提交应聚焦、可复核，说明变更动机、受影响模块、验证结果及未解决问题。不要包含 `.staging/`、恢复包、个人路径、密钥、coder 冻结提交或不相关 ZIP。项目采用 MIT License，详见 `LICENSE`；公开贡献和再分发须保留许可证声明。

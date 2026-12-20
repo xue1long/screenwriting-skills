@@ -1,3 +1,4 @@
+CHANGELOG.md
 CHANGELOG_v1.3.0.md
 CHANGELOG_v1.4.0.md
 CHANGELOG_v1.5.0.md
@@ -6,6 +7,8 @@ CHANGELOG_v1.7.0.md
 CHANGELOG_v1.7.1.md
 CHANGELOG_v1.7.2.md
 CHANGELOG_v1.8.0.md
+CONTRIBUTING.md
+LICENSE
 MODULE_INDEX.md
 README.md
 SKILL.md
@@ -18,7 +21,6 @@ audits/README.md
 audits/REMEDIATION_BACKLOG.md
 audits/V1.7.1_CROSS_SKILL_REGRESSION.json
 audits/V1.7.1_STATIC_VALIDATION.json
-audits/V1.7.2_REGRESSION_RESULTS.json
 audits/V1.7.2_SHOUDAO_JOINT_REGRESSION.md
 audits/V1.8.0_ALL_REGRESSION_RESULTS.json
 audits/V1.8.0_REGRESSION_RESULTS.json
@@ -46,6 +48,7 @@ scene_audits/05_world_war_z_scene_audit.md
 scene_audits/06_train_to_busan_scene_audit.md
 scene_audits/README.md
 scene_audits/SCENE_CLAIM_LEDGER.csv
+skill_compatibility_report.md
 skills/character-relationship-design/MODULE_INDEX.md
 skills/character-relationship-design/README.md
 skills/character-relationship-design/SKILL.md
@@ -183,12 +186,13 @@ templates/scene_card_template.md
 templates/story_diagnostic_template.md
 templates/survival_resource_ledger_template.md
 templates/technique_card_template.md
+test_results.md
 tests/distillation_quality_checklist.md
 tests/fixtures/shoudao_60s/baseline_v1_7_1_execution.md
 tests/fixtures/shoudao_60s/golden_screenplay.md
 tests/fixtures/shoudao_60s/project_brief.md
 tests/output_quality_checklist.md
-tests/run_v1_7_2_regression.py
+tests/repo_consistency.py
 tests/run_v1_8_0_all_regressions.py
 tests/run_v1_8_0_regression.py
 tests/ssi_package_validation.py
@@ -198,4 +202,3 @@ workflows/multi_case_design.md
 workflows/original_story_transfer.md
 workflows/scene_design.md
 workflows/story_diagnosis.md
-模块总览.md

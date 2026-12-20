@@ -139,7 +139,7 @@
 
 总控负责项目管理、故事内核、全稿整合与修订治理；结构、人物、对白和场景深度任务必须调用各自已安装的专业子 Skill。总控旧同名工作流仅用于 `triage-only`，不得替代专业入口。电影案例检索仍调用本知识库根入口。
 
-## 专业子 Skill 唯一深度入口（系统 v1.7.2）
+## 专业子 Skill 唯一深度入口
 - 故事结构设计：`skills/story-structure-design/SKILL.md`
 - 人物与关系设计：`skills/character-relationship-design/SKILL.md`
 - 对白与剧本表达：`skills/dialogue-screenplay-expression/SKILL.md`

@@ -26,4 +26,4 @@
 
 ## 输出
 
-按 `templates/sequence_map_template.md` 输出。若用户只要场景标题，可只输出标题和每场功能，但不得隐藏内部因果检查。
+按 `../templates/sequence_map_template.md` 输出。若用户只要场景标题，可只输出标题和每场功能，但不得隐藏内部因果检查。

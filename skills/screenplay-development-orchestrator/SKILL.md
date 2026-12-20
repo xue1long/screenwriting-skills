@@ -1,7 +1,7 @@
 ---
 name: screenplay-development-orchestrator
 version: 1.2.0
-description: 剧本开发总控 Skill。负责理解创作目标、管理项目状态、规划开发阶段、路由调用电影案例库与场景生成诊断子 Skill，协调故事构思、结构、人物、场景、对白、诊断、修订和交付，确保全剧本因果、连续性与用户决策一致。
+description: 剧本开发总控 Skill。负责理解创作目标、管理项目状态、规划开发阶段、路由调用电影案例库与故事结构设计、人物与关系设计、对白与剧本表达、场景生成与诊断四个专业子 Skill，协调故事构思、结构、人物、场景、对白、诊断、修订和交付，确保全剧本因果、连续性与用户决策一致。
 ---
 
 # 剧本开发总控 Skill
@@ -110,9 +110,9 @@ description: 剧本开发总控 Skill。负责理解创作目标、管理项目�
 - 电影机制参考、案例比较、电影蒸馏 → 多电影案例知识库；新电影入库必须遵守 FDS-001。
 - 单场戏、连续场景、场景改写或诊断 → 场景生成与诊断 Skill。
 - 故事核心不清（premise/logline/主题问题）→ `workflows/develop_story_core.md`；一旦进入结构设计、诊断、修订或压缩，必须调用 `../story-structure-design/SKILL.md`。
-- 结构设计/诊断/修订/压缩 → 唯一调用 `../story-structure-design/SKILL.md`；`develop_structure.md` 只可用于初步分流，不得替代。
-- 人物设计/诊断/弧光/群像 → 唯一调用 `../character-relationship-design/SKILL.md`；`develop_characters.md` 只可用于初步分流，不得替代。
-- 对白规划/写作/诊断/改写/格式化 → 唯一调用 `../dialogue-screenplay-expression/SKILL.md`；`dialogue_and_format.md` 只可用于初步分流，不得替代。涉及单场行动与状态变化时协同场景 Skill。
+- 结构设计/诊断/修订/压缩 → 唯一调用 `../story-structure-design/SKILL.md`；`workflows/develop_structure.md` 只可用于初步分流，不得替代。
+- 人物设计/诊断/弧光/群像 → 唯一调用 `../character-relationship-design/SKILL.md`；`workflows/develop_characters.md` 只可用于初步分流，不得替代。
+- 对白规划/写作/诊断/改写/格式化 → 唯一调用 `../dialogue-screenplay-expression/SKILL.md`；`workflows/dialogue_and_format.md` 只可用于初步分流，不得替代。涉及单场行动与状态变化时协同场景 Skill。
 - 完整剧本问题 → `workflows/full_script_review.md`。
 - 多模块结论冲突 → `workflows/integration_and_conflict_resolution.md`。
 
@@ -147,12 +147,8 @@ description: 剧本开发总控 Skill。负责理解创作目标、管理项目�
 ## 13. 版本
 
 ### v1.2.0（当前）
-- frontmatter 版本与本节版本记录同步；结构、人物、对白专业深度任务唯一交由对应子 Skill。
-- 总控旧同名工作流仅保留 `triage-only`，不得产出完整专业工件。
-
-### v1.2.0
-- 将三个专业子 Skill 设为结构、人物、对白领域的唯一深度执行入口。
-- 将总控同名旧工作流降级为 triage-only，明确禁止重复产出专业工件。
+- frontmatter 版本与本节版本记录同步。
+- 将三个专业子 Skill 设为结构、人物、对白领域的唯一深度执行入口；总控旧同名工作流仅保留 `triage-only`，不得产出完整专业工件。
 - 收敛能力注册表与路由规则，降低重复执行和规范漂移风险。
 
 ### v1.1.0

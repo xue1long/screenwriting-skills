@@ -6,7 +6,7 @@
 
 ## 阶段 0：项目定义（G0）
 
-读取或建立 `templates/project_brief_template.md`。确认媒介（电影/短片/短剧/剧集/动画等）、类型、目标观众、时长/集数、平台或制作约束、用户想要的观感。缺少非关键资料时采用标注过的假设，不做长问卷。
+读取或建立 `../templates/project_brief_template.md`。确认媒介（电影/短片/短剧/剧集/动画等）、类型、目标观众、时长/集数、平台或制作约束、用户想要的观感。缺少非关键资料时采用标注过的假设，不做长问卷。
 
 **输出：** Project Brief、项目状态初始版。
 
@@ -32,7 +32,7 @@
 
 ## 阶段 6：场景开发（G5）
 
-调用 `../scene-generation-diagnosis/SKILL.md`：GENERATE 生成场景；DIAGNOSE 检查场景；REWRITE 改写；SEQUENCE 设计连续场景链。总控提供上下文不变量和前后场状态；接收场景结果后检查人物、时间线、道具、空间、信息与后续接口。
+调用 `../../scene-generation-diagnosis/SKILL.md`：GENERATE 生成场景；DIAGNOSE 检查场景；REWRITE 改写；SEQUENCE 设计连续场景链。总控提供上下文不变量和前后场状态；接收场景结果后检查人物、时间线、道具、空间、信息与后续接口。
 
 ## 阶段 7：对白与剧本化（G6）
 

@@ -55,7 +55,7 @@
 python tests/run_v1_8_0_all_regressions.py
 ```
 
-该命令运行 v1.8.0 包级离线回归和 SSI 回归，并写入 `audits/V1.8.0_ALL_REGRESSION_RESULTS.json`。这些检查验证本地包工件和预设样本，不等同于 Agent 运行时或真实模型调用测试。
+该命令运行 v1.8.0 包级离线回归、SSI 回归和仓库一致性检查，并写入 `audits/V1.8.0_ALL_REGRESSION_RESULTS.json` 及各套件结果。这些检查验证本地包工件、文档一致性和预设样本，不等同于 Agent 运行时或真实模型调用测试。
 
 ## 正式知识与研究资产
 
@@ -65,15 +65,15 @@ B7-01D-16 至 B7-01D-23-R1 是独立研究与证据恢复项目；其历史 ZIP�
 
 ## 开发状态
 
-正式系统 v1.8.0 包含 5 个子 Skill、六部电影案例、15 张技巧卡及 SSI 的 6 张类型策略卡。历史变更只按源包中已有的 v1.3.0–v1.8.0 changelog 记录；本次仓库整理不构成 Skill 版本升级。当前兼容性和测试说明见 [skill_compatibility_report.md](skill_compatibility_report.md) 与 [test_results.md](test_results.md)。
+正式系统 v1.8.0 包含 5 个子 Skill、六部电影案例、15 张技巧卡及 SSI 的 6 张类型策略卡。历史变更按 `CHANGELOG.md` 与 v1.3.0–v1.8.0 版本文件记录；v1.2.1/v1.2.0 根入口原记录已迁入 `CHANGELOG.md`。本次仓库整理不构成 Skill 版本升级。当前兼容性和测试说明见 [skill_compatibility_report.md](skill_compatibility_report.md) 与 [test_results.md](test_results.md)。
 
 ## 路线图
 
-- 完成许可证与公开发布范围确认。
+- 确认公开发布范围与发布流程（许可证已采用 MIT，见 `LICENSE`）。
 - 对外部 Agent 的发现和加载流程做可复现验证后，再声明具体兼容性。
 - 按正式证据门槛完成研究恢复；达到标准前维持策略卡草稿状态。
 - 持续维护引用、回归样本和模块索引。
 
 ## License
 
-许可证尚未由维护者确认，因此当前没有 `LICENSE` 文件，也不应据此推定项目已授权再分发。首次公开发布需先选择许可证并核实项目全部内容的发布权。
+本项目采用 MIT License，全文见 [LICENSE](LICENSE)。再分发或复用须保留许可证中的版权与许可声明。

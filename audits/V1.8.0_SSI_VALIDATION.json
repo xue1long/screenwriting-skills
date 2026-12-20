@@ -22,8 +22,9 @@
     "反转型悬疑短片"
   ],
   "tests": {
-    "ssi_static_and_fixture_regression": "PASS",
-    "package_regression": "PASS 67/67",
+    "ssi_static_and_fixture_regression": "PASS 22/22",
+    "package_regression": "PASS 70/70",
+    "repo_consistency": "PASS 25/25",
     "live_model_skill_invocation": "NOT RUN"
   },
   "limitations": [

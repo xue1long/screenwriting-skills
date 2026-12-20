@@ -5,7 +5,7 @@
 | 用户请求/症状 | 首选流程 | 协作能力 | 主要交付 |
 |---|---|---|---|
 | 只有一个创意，不知道怎么开始 | `workflows/project_intake_and_routing.md` → `workflows/develop_story_core.md` | 案例库按需 | 项目简报、premise、logline |
-| 有梗概，想发展成电影/短剧 | `workflows/project_pipeline.md` | 故事内核、人物、结构、场景子 Skill | 分阶段开发包 |
+| 有梗概，想发展成电影/短剧 | `workflows/project_pipeline.md` | 故事内核、结构、人物、对白、场景子 Skill | 分阶段开发包 |
 | 故事核心不够吸引人 | `workflows/develop_story_core.md` | 案例库可选 | premise/logline/主题问题；不输出正式结构蓝图 |
 | 中段拖沓/故事散 | `../story-structure-design/SKILL.md` | 案例库结构模块、T02/T10/T14 | 结构骨架、序列任务表 |
 | 人物扁平/关系没有戏 | `../character-relationship-design/SKILL.md` | 案例库人物/冲突模块 | 人物档案、关系网、弧光 |

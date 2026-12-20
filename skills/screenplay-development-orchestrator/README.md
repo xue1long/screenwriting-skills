@@ -5,7 +5,7 @@
 ## 使用
 
 - 独立安装：将本目录整体放入支持的 Skills 目录，入口为 `SKILL.md`。
-- 集成使用：保留在案例知识库的 `skills/screenplay-development-orchestrator/` 路径，由根入口在项目级任务时路由到此。
+- 集成使用：保留在案例库的 skills/screenplay-development-orchestrator 路径，由根入口在项目级任务时路由到此。
 - 只需要单场戏时，直接使用 `../scene-generation-diagnosis/SKILL.md`，不必启动完整项目流程。
 
 ## 主要文件

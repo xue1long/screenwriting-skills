@@ -40,6 +40,6 @@
 
 
 ## 路径与调用约束（v1.0.1）
-- 本目录下工作流文件名必须与上方 `SKILL.md` 的能力模式表一致：`generate_scene.md`、`diagnose_scene.md`、`rewrite_scene.md`、`design_sequence.md`。
+- 本目录下工作流文件名必须与上方 `SKILL.md` 的能力模式表一致：`workflows/generate_scene.md`、`workflows/diagnose_scene.md`、`workflows/rewrite_scene.md`、`workflows/design_sequence.md`。
 - 模块引用必须使用仓库内真实文件名；当前连续性模块为 `modules/05_causality_and_continuity.md`。
 - 若索引引用的文件不存在，视为包完整性错误：停止调用该路径，先修复索引或文件，不得静默跳过。

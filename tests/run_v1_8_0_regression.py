@@ -51,7 +51,7 @@ check("module_index_no_old_installed_claim","暂由总控内置工作流执行" 
 # All referenced workflow paths in the orchestrator's routing table must resolve.
 for rel in re.findall(r"`((?:workflows|\.\./[^`]+/workflows)/[^`]+\.md)`", orch_skill):
     resolved=(ROOT/"skills/screenplay-development-orchestrator"/rel).resolve()
-    check("orchestrator_workflow_exists:"+rel, resolved.is_file(), str(resolved))
+    check("orchestrator_workflow_exists:"+rel, resolved.is_file(), rel)
 
 # Specialist workflow files: assert expected counts and distinct file bodies.
 workflow_sets={
@@ -84,5 +84,5 @@ result={"package":"AI 编剧知识库与开发系统 v1.8.0","sample":"《收到
 out=ROOT/"audits/V1.8.0_REGRESSION_RESULTS.json"
 out.parent.mkdir(exist_ok=True)
 out.write_text(json.dumps(result,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
-print(json.dumps({"passed":result["passed"],"total":result["total"],"failed":result["failed"],"report":str(out)},ensure_ascii=False,indent=2))
+print(json.dumps({"passed":result["passed"],"total":result["total"],"failed":result["failed"],"report":out.relative_to(ROOT).as_posix()},ensure_ascii=False,indent=2))
 sys.exit(0 if not result["failed"] else 1)

@@ -11,7 +11,7 @@
 
 ## 安装
 
-将 `scene-generation-diagnosis/` 目录整体放入你使用的 Skills 目录，并确保入口文件名为 `SKILL.md`。若与本知识库一起使用，建议保留在 `skills/scene-generation-diagnosis/`，上级案例库入口会链接到它。
+将本目录整体放入你使用的 Skills 目录，并确保入口文件名为 `SKILL.md`。若与本知识库一起使用，建议保留在案例库的 skills 目录，上级案例库入口会链接到它。
 
 ## 快速调用
 
