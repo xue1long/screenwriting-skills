@@ -1,3 +1,4 @@
+.mcp.json
 CHANGELOG.md
 CHANGELOG_v1.3.0.md
 CHANGELOG_v1.4.0.md
@@ -66,6 +67,16 @@ skills/character-relationship-design/workflows/character_arc.md
 skills/character-relationship-design/workflows/character_design.md
 skills/character-relationship-design/workflows/character_diagnosis.md
 skills/character-relationship-design/workflows/ensemble_design.md
+skills/creative-workshop/MODULE_INDEX.md
+skills/creative-workshop/README.md
+skills/creative-workshop/SKILL.md
+skills/creative-workshop/templates/hybrid-idea-batch-prompt.md
+skills/creative-workshop/templates/idea_shortlist.md
+skills/creative-workshop/templates/novel-idea-card.md
+skills/creative-workshop/templates/short-drama-prompt-pack.md
+skills/creative-workshop/tests/quality_gate.md
+skills/creative-workshop/tests/validation_checklist.md
+skills/creative-workshop/workflows/idea_generation_and_screening.md
 skills/dialogue-screenplay-expression/MODULE_INDEX.md
 skills/dialogue-screenplay-expression/README.md
 skills/dialogue-screenplay-expression/SKILL.md

@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "storyloom": {
+      "type": "stdio",
+      "command": "python",
+      "args": [
+        "-B",
+        "../../002-素材收集/storyloom-data/r5-trial-20261222/run-storyloom-mcp.py"
+      ],
+      "env": {}
+    }
+  }
+}
